@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品定位与亮点 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>爪门清 PawClear</h1>
+        <div class="version">产品设计文档 v1.1</div>
+      </div>
+      <nav>
+        <div class="nav-group">总览</div>
+        <a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div>
+        <a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1 class="doc-title">02 · 产品定位与亮点</h1>
+      <div class="doc-meta">
+        <span>文档编号：PD-02</span>
+        <span>版本：v1.1</span>
+        <span>更新：2026-06-20</span>
+      </div>
+
+      <div class="card card-highlight">
+        <h3 style="margin-top:0">品牌定稿</h3>
+        <p><strong>中文：</strong>爪门清 · <strong>英文：</strong>PawClear · <strong>Slogan：</strong>进门事儿，爪门清</p>
+        <p style="margin:0"><strong>体验主张：</strong>地图优先 · 铲屎官决策数据一眼可见 · 核实可信</p>
+      </div>
+
+      <h2>产品定位画布</h2>
+      <table>
+        <thead><tr><th>维度</th><th>定义</th></tr></thead>
+        <tbody>
+          <tr><td>产品名称</td><td><strong>爪门清 PawClear</strong></td></tr>
+          <tr><td>一句话定位</td><td>深圳宠主的携宠出行地图 — 地图上看清哪里能进，规则门儿清</td></tr>
+          <tr><td>默认体验</td><td>全屏地图 + 底部 POI 卡片；可自由切换列表</td></tr>
+          <tr><td>产品形态</td><td>微信小程序（个人主体 MVP）</td></tr>
+          <tr><td>地理范围</td><td>深圳市，首发南山区 + 福田区</td></tr>
+          <tr><td>核心品类</td><td>遛狗地 / 携宠餐饮 / 携宠商场</td></tr>
+          <tr><td>核心资产</td><td>经核实的宠物友好场所数据库</td></tr>
+          <tr><td>非目标</td><td>不做电商、不做社交、不做医疗、不做全国平台</td></tr>
+        </tbody>
+      </table>
+
+      <h2>目标用户</h2>
+      <table>
+        <thead><tr><th>用户群</th><th>特征</th><th>核心场景</th><th>频率</th></tr></thead>
+        <tbody>
+          <tr><td><strong>主力用户</strong><br>年轻养狗族</td><td>25–40 岁，一线白领，视宠物为家人</td><td>周末遛狗、携宠吃饭、逛商场</td><td>周 2–3 次</td></tr>
+          <tr><td>次要用户<br>养猫族</td><td>猫包出行，需求偏商场/咖啡</td><td>短途出行、找允许猫进入的场所</td><td>月 2–4 次</td></tr>
+          <tr><td>潜力用户<br>新迁入深宠主</td><td>不熟悉本地政策与场所</td><td>找合法遛狗地、了解深圳养犬规则</td><td>首月高频</td></tr>
+        </tbody>
+      </table>
+
+      <h2>价值主张</h2>
+      <div class="card card-highlight">
+        <p><strong>对宠主：</strong>出门前 30 秒搞定决策，不用逐个打电话，不怕到店被拒。</p>
+        <p><strong>对城市：</strong>推动宠物友好信息透明化，配合深圳「宠物友好城市」建设。</p>
+        <p style="margin:0"><strong>对商家（远期）：</strong>精准触达养宠人群，获得「已核实」信任背书。</p>
+      </div>
+
+      <h2>六大产品亮点（护城河）</h2>
+      <table>
+        <thead><tr><th>#</th><th>亮点</th><th>用户感知</th><th>竞品差距</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>白名单，不是黄页</strong></td>
+            <td>默认只展示已核实/政府认证场所</td>
+            <td>高德/点评：有店名，不知能否带宠</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>宠物规则结构化</strong></td>
+            <td>室内/外摆、体型、嘴套、设施一目了然</td>
+            <td>竞品仅「宠物友好」四字标签</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>深圳政策适配</strong></td>
+            <td>区分官方可遛狗公园 vs 普通禁犬公园</td>
+            <td>地图把所有公园标成可去</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><strong>核实时间戳</strong></td>
+            <td>「2026-06-20 电话核实」，过期提醒复核</td>
+            <td>点评评论可能 3 年前已失效</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><strong>避坑共建</strong></td>
+            <td>用户纠错 → 运营复核 → 保护下一位宠主</td>
+            <td>小红书踩坑帖散落无法系统化</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td><strong>城市深度</strong></td>
+            <td>南山 50 家精品 &gt; 全国 10 万家水数据</td>
+            <td>大平台地图是附属功能，不做深</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Slogan 候选</h2>
+      <ul>
+        <li>「带毛孩子出门，先查白名单」</li>
+        <li>「每一个地点，我们都核实过」</li>
+        <li>「深圳宠主的携宠出行指南」</li>
+      </ul>
+
+      <h2>产品边界（明确不做）</h2>
+      <table>
+        <thead><tr><th>不做</th><th>原因</th></tr></thead>
+        <tbody>
+          <tr><td>宠物交易、领养</td><td>资质与合规风险</td></tr>
+          <tr><td>在线诊疗、预约</td><td>个人主体无医疗类目</td></tr>
+          <tr><td>自建导航/路线规划</td><td>地图资质与审核风险</td></tr>
+          <tr><td>社区/动态/交友</td><td>分散精力，非核心痛点</td></tr>
+          <tr><td>全国多城同步</td><td>数据核实无法跟上</td></tr>
+          <tr><td>未核实数据默认展示</td><td>伤害信任，违背定位</td></tr>
+        </tbody>
+      </table>
+
+      <h2>核心指标（产品成功定义）</h2>
+      <table>
+        <thead><tr><th>阶段</th><th>北极星指标</th><th>辅助指标</th></tr></thead>
+        <tbody>
+          <tr><td>MVP 上线 1 月</td><td>已核实场所数 ≥ 50</td><td>周活 ≥ 200；纠错率 ≥ 5%</td></tr>
+          <tr><td>3 月</td><td>已核实场所数 ≥ 150</td><td>周活 ≥ 1000；核实准确率 ≥ 90%</td></tr>
+          <tr><td>6 月</td><td>深圳核心区覆盖完成</td><td>分享带来新用户 ≥ 30%</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-06-20",
+  "area": "深圳南山区（中心 22.5333, 113.9304，半径 5km）",
+  "summary": {
+    "gov_page_usable": true,
+    "gov_parks_matched": "11/11",
+    "nanshan_official_pet_park": "四海公园宠物乐园（位于四海公园内东门）",
+    "nanshan_bonus_pet_park": "南油社区宠物公园（高德有 POI，不在政府 11 名单，需核实）",
+    "general_parks_5km": 70,
+    "pet_friendly_restaurants_5km": 32,
+    "note": "普通公园默认不可遛狗（深圳条例），仅政府公布名单内可携犬"
+  },
+  "gov_official_pet_parks_nanshan": [
+    {
+      "name": "四海公园宠物乐园",
+      "parent_park": "四海公园",
+      "address": "公园路82-2号（东门宠物活动区）",
+      "location": { "lng": 113.92704, "lat": 22.496265 },
+      "description": "位于四海公园东门，配备宠物活动设施、饮水池、休憩坐凳",
+      "source": "cgj.sz.gov.cn + 高德「四海公园」",
+      "verify_status": "gov_certified"
+    }
+  ],
+  "amap_bonus_nanshan": [
+    {
+      "name": "南油社区宠物公园",
+      "address": "南油社区兴南路与好运街交汇处西南角",
+      "location": { "lng": 113.929046, "lat": 22.506758 },
+      "source": "amap_keyword",
+      "verify_status": "pending_review"
+    }
+  ],
+  "pet_friendly_restaurants_sample": [
+    { "name": "冬阴功泰国菜(南山店)", "address": "南山大道2039号", "type": "泰国菜" },
+    { "name": "GEISHA ONLY瑰夏花园", "address": "中山南街与中山东街交叉口南60米", "type": "咖啡厅" },
+    { "name": "MEETOO CAFE", "address": "春景街62号", "type": "咖啡厅" },
+    { "name": "SAANCI山池咖啡(kaledo店)", "address": "文心5路33号保利文化广场", "type": "咖啡" },
+    { "name": "大四囍咖啡(讯美科技广场店)", "address": "讯美科技广场3号楼", "type": "咖啡厅" },
+    { "name": "THE RAVEN乌鸦咖啡(大冲店)", "address": "科润路大冲新城花园", "type": "咖啡厅" },
+    { "name": "Shake Shack(深圳万象天地店)", "address": "深南大道9668号万象天地", "type": "西餐" },
+    { "name": "王繁星面馆(深圳湾万象城店)", "address": "深圳湾万象城D区B1", "type": "面馆" }
+  ],
+  "general_parks_sample_first_10": [
+    "荔香公园", "学府社区公园", "柘园", "马家龙街心公园", "柏斯登梦公园",
+    "高新中四道社区公园", "滨海共栖花园", "古城社区公园", "中山公园", "大沙河公园"
+  ],
+  "data_quality_warnings": [
+    "关键词「宠物友好」不加 types 过滤会混入大量酒店",
+    "政府公园名直接高德搜索易匹配到宠物店，需用主公园名+人工规则",
+    "政府页 Python requests 可能 SSL 失败，建议用 curl 或本机浏览器抓取",
+    "餐饮「宠物友好」标签需电话核实，不可直接展示为已确认"
+  ]
+}

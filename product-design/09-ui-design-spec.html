@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI 设计规范 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>爪门清 PawClear</h1>
+        <div class="version">产品设计文档 v1.1 · 深圳</div>
+      </div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">09 · UI 设计规范</h1>
+      <div class="doc-meta">
+        <span>品牌：爪门清 PawClear</span>
+        <span>版本：v1.1</span>
+        <span>更新：2026-06-20</span>
+      </div>
+
+      <h2>1. 品牌视觉</h2>
+      <table>
+        <thead><tr><th>项目</th><th>内容</th></tr></thead>
+        <tbody>
+          <tr><td>中文名</td><td>爪门清</td></tr>
+          <tr><td>英文名</td><td>PawClear</td></tr>
+          <tr><td>Slogan</td><td>进门事儿，爪门清</td></tr>
+          <tr><td>副标题</td><td>深圳宠物友好白名单</td></tr>
+          <tr><td>气质</td><td>清新、可信、温暖、略带俏皮</td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. 色彩系统</h2>
+      <p>
+        <span class="pc-color-swatch swatch-primary"></span>主色 #1F8A70 信任、自然、宠物友好<br>
+        <span class="pc-color-swatch swatch-light"></span>浅主色 #34C9A0 渐变、高亮<br>
+        <span class="pc-color-swatch swatch-accent"></span>强调色 #FF8C5A CTA、活动<br>
+        <span class="pc-color-swatch swatch-gov"></span>政府认证 #3B82F6 官方公园标点<br>
+        <span class="pc-color-swatch swatch-bg"></span>背景 #F0F7F4 页面底色
+      </p>
+      <table>
+        <thead><tr><th>语义色</th><th>色值</th><th>用途</th></tr></thead>
+        <tbody>
+          <tr><td>成功/可进</td><td>#047857 / #ECFDF5</td><td>可携宠、已核实</td></tr>
+          <tr><td>警告/有条件</td><td>#C2410C / #FFF7ED</td><td>仅外摆、有条件</td></tr>
+          <tr><td>危险/不可进</td><td>#DC2626 / #FEF2F2</td><td>不可进、已下线</td></tr>
+          <tr><td>文字主色</td><td>#1A1A2E</td><td>标题</td></tr>
+          <tr><td>文字次色</td><td>#64748B</td><td>说明、辅助</td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. 字体与圆角</h2>
+      <ul>
+        <li>字体：PingFang SC / 系统默认 sans-serif</li>
+        <li>标题：16–18px，字重 700</li>
+        <li>正文：14px，字重 400</li>
+        <li>标签/辅助：11–12px</li>
+        <li>卡片圆角：16px · 按钮圆角：12px · 标签圆角：6–8px</li>
+      </ul>
+
+      <h2>4. 核心布局：地图优先</h2>
+      <pre>┌─────────────────────────────┐
+│ [爪门清] 区域    [地图|列表] │  ← 浮动顶栏（毛玻璃）
+│ 🔍 搜索框                    │
+│ [遛狗地][餐饮][商场][已核实]  │  ← 分类 Chips
+├─────────────────────────────┤
+│                             │
+│         全屏地图             │  ← 默认占 65–75% 可视区
+│      📍标点（按核实着色）      │
+│            ⊙ 用户位置         │
+│                             │
+├─────────────────────────────┤
+│ ─── 拖动条 ───               │  ← 底部 Sheet（可上滑展开）
+│ [图] 店名  距离 步行时间       │
+│ [可进][外摆][体型][牵引]      │  ← 铲屎官决策标签
+│ ✅ 核实日期条                 │
+│ [导航] [电话] [详情→]         │
+├─────────────────────────────┤
+│  地图 | 官方公园 | 投稿 | 我的 │  ← 底部 Tab
+└─────────────────────────────┘</pre>
+
+      <h2>5. 铲屎官数据展示层级</h2>
+      <table>
+        <thead><tr><th>层级</th><th>位置</th><th>展示内容</th></tr></thead>
+        <tbody>
+          <tr><td>L1 地图标点</td><td>地图</td><td>品类图标 + 核实颜色（一眼区分可信度）</td></tr>
+          <tr><td>L2 底部卡片</td><td>Sheet</td><td>名称、距离、4–6 个决策标签、核实条、快捷按钮</td></tr>
+          <tr><td>L3 详情页</td><td>全屏</td><td>完整规则网格、实拍、避坑、设施、电话/营业时间</td></tr>
+          <tr><td>L4 列表模式</td><td>列表卡片</td><td>同 L2 + 营业时间一行</td></tr>
+        </tbody>
+      </table>
+
+      <h2>6. 组件规范</h2>
+      <table>
+        <thead><tr><th>组件</th><th>规范</th></tr></thead>
+        <tbody>
+          <tr><td>顶栏</td><td>毛玻璃 white 92% + blur 12px，不遮挡地图过多</td></tr>
+          <tr><td>分类 Chips</td><td>横向滚动，选中=深绿底白字</td></tr>
+          <tr><td>地图标点</td><td>水滴形 36px，选中 44px + 绿色光晕</td></tr>
+          <tr><td>底部 Sheet</td><td>默认露 1/3 屏；上滑全屏详情</td></tr>
+          <tr><td>数据标签</td><td>浅灰底默认；绿色=正向；橙色=有条件</td></tr>
+          <tr><td>主按钮</td><td>绿色渐变，圆角 12px，「导航」为主 CTA</td></tr>
+          <tr><td>核实条</td><td>浅绿底 #ECFDF5，11px，必含日期+方式</td></tr>
+        </tbody>
+      </table>
+
+      <h2>7. 地图 / 列表切换</h2>
+      <ul>
+        <li><strong>默认：</strong>地图模式（用户打开即见附近标点）</li>
+        <li><strong>切换：</strong>右侧浮动按钮或顶栏 Toggle</li>
+        <li><strong>记忆：</strong>本地记录用户上次选择（可选）</li>
+        <li><strong>列表场景：</strong>弱网、偏好扫一眼对比多家时使用</li>
+      </ul>
+
+      <h2>8. 小程序适配注意</h2>
+      <ul>
+        <li>使用微信原生 <code>map</code> 组件 + 自定义 callout 或 cover-view 标点</li>
+        <li>底部 Sheet 可用 movable-view 或自定义动画</li>
+        <li>个人主体：地图仅标点展示，导航跳转系统地图</li>
+        <li>定位权限拒绝时：顶栏提示 + 默认南山区中心</li>
+      </ul>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户旅程 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">06 · 用户旅程</h1>
+      <div class="doc-meta"><span>文档编号：PD-06</span><span>版本：v1.0</span><span>更新：2026-06-20</span></div>
+
+      <h2>旅程 1：周末遛狗（最高频）</h2>
+      <div class="card">
+        <p><strong>用户：</strong>南山养狗族小王 · <strong>场景：</strong>周六上午想带柯基出门遛狗</p>
+        <div class="flow">
+          <span class="flow-step">打开小程序</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">授权定位</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">默认「遛狗地」Tab</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">看到四海公园宠物乐园 1.2km</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">查看规则：牵引即可、有草坪</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">点击导航</span>
+        </div>
+        <p><strong>关键触点：</strong>政府认证标签建立信任 · 规则卡避免白跑 · 全程 &lt; 30 秒决策</p>
+        <p><strong>成功指标：</strong>完成导航跳转 · 停留详情页 &gt; 15 秒</p>
+      </div>
+
+      <h2>旅程 2：携宠吃饭</h2>
+      <div class="card">
+        <p><strong>用户：</strong>福田养宠情侣 · <strong>场景：</strong>周日中午想找可带狗的咖啡厅</p>
+        <div class="flow">
+          <span class="flow-step">打开 → 携宠餐饮 Tab</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">筛选「外摆可携宠」</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">GEISHA ONLY 瑰夏花园 800m</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">详情：仅外摆、小型犬</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">电话确认今日外摆开放</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">导航前往</span>
+        </div>
+        <p><strong>痛点解决：</strong>不用在点评翻几十条评论 · 核实日期让用户敢信</p>
+      </div>
+
+      <h2>旅程 3：到店被拒 → 纠错</h2>
+      <div class="card card-warn">
+        <p><strong>用户：</strong>任意宠主 · <strong>场景：</strong>按推荐到店却被保安拒绝</p>
+        <div class="flow">
+          <span class="flow-step">打开详情页</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">点击「信息不对」</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">选「不允许携宠进入」</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">拍现场照 + 补充说明</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">提交 → 场所降级待复核</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">运营 48h 核实并更新</span>
+        </div>
+        <p><strong>产品价值：</strong>每一次纠错让数据库更准确 · 用户从消费者变为共建者</p>
+      </div>
+
+      <h2>旅程 4：发现新店投稿</h2>
+      <div class="card">
+        <p><strong>用户：</strong>社区活跃宠主 · <strong>场景：</strong>发现新开的宠物友好咖啡</p>
+        <div class="flow">
+          <span class="flow-step">我的 → 投稿新场所</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">填写店名、地址、规则</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">上传门口宠物友好标识照</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">提交待审核</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">运营电话核实</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">上线 + 投稿人获「发现者」标</span>
+        </div>
+      </div>
+
+      <h2>旅程 5：新来深圳宠主</h2>
+      <div class="card">
+        <p><strong>用户：</strong>刚搬来深圳的养宠人 · <strong>场景：</strong>不了解深圳公园禁犬政策</p>
+        <div class="flow">
+          <span class="flow-step">首页 Banner「官方遛狗地」</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">专题页：深圳 11 座合法宠物公园</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">了解政策：普通公园禁止犬只</span>
+          <span class="flow-arrow">→</span>
+          <span class="flow-step">选择最近官方公园 → 导航</span>
+        </div>
+        <p><strong>差异化：</strong>这是高德/点评无法提供的新手决策内容</p>
+      </div>
+
+      <h2>触点情绪曲线</h2>
+      <table>
+        <thead><tr><th>阶段</th><th>用户情绪</th><th>产品设计应对</th></tr></thead>
+        <tbody>
+          <tr><td>打开小程序</td><td>期待但担心不准</td><td>信任条 + 核实数量展示</td></tr>
+          <tr><td>浏览列表</td><td>对比选择</td><td>清晰标签 + 规则摘要</td></tr>
+          <tr><td>查看详情</td><td>寻求确定感</td><td>核实状态条 + 规则卡</td></tr>
+          <tr><td>到店</td><td>紧张是否被拒</td><td>准确规则减少意外</td></tr>
+          <tr><td>被拒/踩坑</td><td>愤怒失望</td><td>一键纠错，快速响应</td></tr>
+          <tr><td>纠错被处理</td><td>被尊重、愿意再信</td><td>48h 反馈通知</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

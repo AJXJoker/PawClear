@@ -1,0 +1,58 @@
+[
+  {
+    "source": "政府页-深圳城管局-宠物公园名单",
+    "status": "fail",
+    "message": "HTTPSConnectionPool(host='cgj.sz.gov.cn', port=443): Max retries exceeded with url: /zjcg/zh/content/post_10406034.html (Caused by SSLError(SSLError(1, '[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1000)')))",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": ""
+  },
+  {
+    "source": "政府页-深圳市场监管局-它经济报道",
+    "status": "partial",
+    "message": "HTTP 200, 页面 26596 字符; 匹配已知公园名 0/11; 段落标题 0 个",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": "可 BeautifulSoup 解析正文，稳定性高于商业平台爬虫"
+  },
+  {
+    "source": "第三方-大众点评-深圳宠物友好搜索页",
+    "status": "fail",
+    "message": "HTTP 200, 疑似反爬/需登录, 页面 564 字符",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": "建议: 人工导出/官方合作/API，不建议生产环境裸爬"
+  },
+  {
+    "source": "第三方-小红书-宠物友好深圳(搜索页)",
+    "status": "partial",
+    "message": "HTTP 200 可拿到 HTML(789882字符)，但动态数据可能需 JS 渲染/签名接口，不适合简单 requests 爬虫",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": "建议: 人工导出/官方合作/API，不建议生产环境裸爬"
+  },
+  {
+    "source": "高德 POI API",
+    "status": "skip",
+    "message": "未设置 AMAP_KEY 环境变量，跳过。请在高德开放平台申请 Web 服务 Key。",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": ""
+  },
+  {
+    "source": "腾讯位置服务 API",
+    "status": "skip",
+    "message": "未设置 TENCENT_KEY 环境变量，跳过。请在腾讯位置服务申请 Key。",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": ""
+  },
+  {
+    "source": "交叉验证-政府公园名→高德坐标",
+    "status": "skip",
+    "message": "需要 AMAP_KEY",
+    "sample_count": 0,
+    "samples": [],
+    "raw_hint": ""
+  }
+]

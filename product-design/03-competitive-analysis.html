@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>竞品分析 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">03 · 竞品分析</h1>
+      <div class="doc-meta"><span>文档编号：PD-03</span><span>版本：v1.0</span><span>更新：2026-06-20</span></div>
+
+      <h2>竞争格局概览</h2>
+      <table>
+        <thead><tr><th>类型</th><th>代表产品</th><th>与我们的关系</th></tr></thead>
+        <tbody>
+          <tr><td>综合本地生活</td><td>美团 / 大众点评 / 高德</td><td>间接竞争，流量大但宠物维度浅</td></tr>
+          <tr><td>垂直宠物平台</td><td>宠胖胖 / 医宠点评</td><td>部分重叠，地图非核心</td></tr>
+          <tr><td>出行场景地图</td><td>滴滴宠物友好地图</td><td>场景不同（打车目的地）</td></tr>
+          <tr><td>民间自发产品</td><td>考骨地图（上海）</td><td>模式最接近，城市不重叠</td></tr>
+          <tr><td>海外标杆</td><td>BringFido / PTalk</td><td>产品形态参考，非直接竞争</td></tr>
+        </tbody>
+      </table>
+
+      <h2>核心竞品对比矩阵</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>能力维度</th>
+            <th>我们（目标）</th>
+            <th>大众点评</th>
+            <th>高德地图</th>
+            <th>宠胖胖</th>
+            <th>考骨地图</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>宠物友好核实</td><td><span class="tag tag-ok">电话/政府认证</span></td><td>UGC 标签</td><td>无</td><td>部分</td><td>电话核实</td></tr>
+          <tr><td>宠物规则结构化</td><td><span class="tag tag-ok">完整字段</span></td><td>无</td><td>无</td><td>弱</td><td>部分</td></tr>
+          <tr><td>官方遛狗公园</td><td><span class="tag tag-gov">政府名单</span></td><td>无</td><td>无</td><td>无</td><td>无</td></tr>
+          <tr><td>核实时间戳</td><td><span class="tag tag-ok">有</span></td><td>无</td><td>无</td><td>无</td><td>部分</td></tr>
+          <tr><td>城市深度</td><td>深圳精品</td><td>全国广浅</td><td>全国广浅</td><td>全国平台</td><td>仅上海</td></tr>
+          <tr><td>默认数据质量</td><td>仅展示已核实</td><td>全量 POI</td><td>全量 POI</td><td>混合</td><td>混合</td></tr>
+          <tr><td>交易闭环</td><td>无（MVP）</td><td>强</td><td>弱</td><td>强</td><td>无</td></tr>
+        </tbody>
+      </table>
+
+      <h2>差异化机会（窗口期）</h2>
+      <div class="card card-highlight">
+        <ol>
+          <li><strong>宠物维度深的 C 端决策地图</strong> — 大平台有 POI 无规则</li>
+          <li><strong>「真宠物友好」可信评价</strong> — PTalk、考骨地图验证了需求</li>
+          <li><strong>深圳政策适配</strong> — 公园禁犬条例下「合法遛狗地」是刚需</li>
+          <li><strong>核实时间戳 + 纠错闭环</strong> — 无人系统化维护</li>
+          <li><strong>2025–2027 窗口期</strong> — 宠物友好从野蛮生长到规范化过渡期</li>
+        </ol>
+      </div>
+
+      <h2>我们的竞争策略</h2>
+      <table>
+        <thead><tr><th>策略</th><th>具体做法</th></tr></thead>
+        <tbody>
+          <tr><td>避开通用竞争</td><td>不做团购、不做全品类 POI、不做全国</td></tr>
+          <tr><td>打「准确」</td><td>宁可少展示，不展示未核实数据</td></tr>
+          <tr><td>打「深」</td><td>南山 50 家精品 &gt; 全城 5000 家水数据</td></tr>
+          <tr><td>打「政策」</td><td>深圳官方 11 公园专题是独家内容</td></tr>
+          <tr><td>借势传播</td><td>「我们打过电话了」类内容天然适合小红书传播</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>原型 · 地图首页 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>爪门清 PawClear</h1>
+        <div class="version">产品设计文档 v1.1 · 深圳</div>
+      </div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">原型 · 地图首页（默认视图）</h1>
+      <div class="doc-meta">
+        <span>品牌：爪门清 PawClear</span>
+        <span>页面：P-01</span>
+        <span>版本：v1.1</span>
+        <span>默认：地图模式</span>
+      </div>
+
+      <div class="card card-highlight">
+        <strong>交互原则：</strong>地图全屏为默认；选中标点弹出底部卡片展示铲屎官决策数据；右上角可切换列表；上滑底部卡片进入详情。
+      </div>
+
+      <div class="wireframe-grid">
+        <!-- 地图模式 -->
+        <div>
+          <div class="wireframe-label">默认 · 地图模式 + 底部 POI 卡片</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen map-first">
+              <div class="pc-map-bg"></div>
+              <div class="pc-map-road" style="width:3px;height:120px;left:48%;top:28%;transform:rotate(15deg)"></div>
+              <div class="pc-map-road" style="width:90px;height:3px;left:22%;top:45%"></div>
+              <div class="pc-user-dot" style="left:47%;top:42%"></div>
+
+              <div class="pc-pin gov" style="left:58%;top:32%"><span>🌳</span></div>
+              <div class="pc-pin verify selected" style="left:38%;top:48%"><span>☕</span></div>
+              <div class="pc-pin verify" style="left:62%;top:55%"><span>🌳</span></div>
+              <div class="pc-pin warn" style="left:28%;top:38%"><span>🏬</span></div>
+
+              <div class="pc-float-top">
+                <div class="pc-brand-pill">
+                  <span class="logo-dot">爪</span>
+                  爪门清 · 南山区
+                </div>
+                <div class="pc-search-bar">🔍 搜索遛狗地、餐厅、商场…</div>
+                <div class="pc-chips">
+                  <span class="pc-chip active">遛狗地</span>
+                  <span class="pc-chip">携宠餐饮</span>
+                  <span class="pc-chip">携宠商场</span>
+                  <span class="pc-chip">✓ 已核实</span>
+                </div>
+              </div>
+
+              <div class="pc-view-toggle">
+                <button class="active">地图</button>
+                <button>列表</button>
+              </div>
+
+              <div class="pc-trust-float">✅ 附近 38 家已核实<br>0 条未验证展示</div>
+
+              <div class="pc-bottom-sheet">
+                <div class="pc-sheet-handle"></div>
+                <div class="pc-poi-card">
+                  <div class="pc-poi-thumb">☕</div>
+                  <div style="flex:1">
+                    <div class="pc-poi-meta">
+                      <span class="tag tag-verify" style="font-size:10px">已核实</span>
+                      <h4>GEISHA ONLY 瑰夏花园</h4>
+                      <div class="pc-poi-dist">📍 800m · 步行约 10 分钟</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="pc-data-row">
+                  <span class="pc-data-tag highlight">✅ 可携宠</span>
+                  <span class="pc-data-tag warn-tag">⚠️ 仅外摆</span>
+                  <span class="pc-data-tag">🐕 小型犬</span>
+                  <span class="pc-data-tag">🔗 需牵引</span>
+                  <span class="pc-data-tag">💧 可带水</span>
+                </div>
+                <div class="pc-verify-strip">📞 2026-06-15 电话核实 · 外摆区开放</div>
+                <div class="pc-quick-actions">
+                  <button class="pc-btn-nav">🧭 导航</button>
+                  <button class="pc-btn-call">📞 电话</button>
+                </div>
+              </div>
+
+              <div class="pc-bottom-nav v2">
+                <div class="active"><span class="nav-icon">🗺️</span>地图</div>
+                <div><span class="nav-icon">🏛️</span>官方公园</div>
+                <div><span class="nav-icon">➕</span>投稿</div>
+                <div><span class="nav-icon">👤</span>我的</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 列表模式 -->
+        <div>
+          <div class="wireframe-label">切换 · 列表模式（备选视图）</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen pc-list-mode">
+              <div class="pc-list-header">
+                <h3>爪门清 · 南山区</h3>
+                <p>38 家已核实 · 进门事儿，爪门清</p>
+              </div>
+              <div class="pc-chips" style="padding:0 12px;margin-top:-10px">
+                <span class="pc-chip">遛狗地</span>
+                <span class="pc-chip active">携宠餐饮</span>
+                <span class="pc-chip">商场</span>
+              </div>
+
+              <div class="pc-list-card">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start">
+                  <div>
+                    <span class="tag tag-verify" style="font-size:10px">已核实</span>
+                    <h4 style="margin:4px 0;font-size:15px">GEISHA ONLY 瑰夏花园</h4>
+                    <div style="font-size:12px;color:#64748b">咖啡厅 · 中山南街</div>
+                  </div>
+                  <div style="text-align:right;font-size:12px;color:var(--primary);font-weight:600">800m</div>
+                </div>
+                <div class="pc-data-row" style="margin:8px 0">
+                  <span class="pc-data-tag highlight">仅外摆</span>
+                  <span class="pc-data-tag">小型犬</span>
+                  <span class="pc-data-tag">牵引</span>
+                </div>
+                <div class="pc-facility-icons">
+                  <span>🕐 10:00-22:00</span>
+                  <span>📞 有电话</span>
+                </div>
+                <div class="pc-verify-strip" style="margin-top:8px">06-15 电话核实</div>
+              </div>
+
+              <div class="pc-list-card">
+                <div style="display:flex;justify-content:space-between">
+                  <div>
+                    <span class="tag tag-gov" style="font-size:10px">政府认证</span>
+                    <h4 style="margin:4px 0;font-size:15px">四海公园宠物乐园</h4>
+                    <div style="font-size:12px;color:#64748b">官方遛狗地 · 公园路</div>
+                  </div>
+                  <div style="font-size:12px;color:var(--primary);font-weight:600">1.2km</div>
+                </div>
+                <div class="pc-data-row" style="margin:8px 0">
+                  <span class="pc-data-tag highlight">✅ 可进</span>
+                  <span class="pc-data-tag">🌿 草坪</span>
+                  <span class="pc-data-tag">💧 饮水</span>
+                  <span class="pc-data-tag">无体型限制</span>
+                </div>
+              </div>
+
+              <div class="pc-bottom-nav v2">
+                <div><span class="nav-icon">🗺️</span>地图</div>
+                <div class="active"><span class="nav-icon">📋</span>列表</div>
+                <div><span class="nav-icon">➕</span>投稿</div>
+                <div><span class="nav-icon">👤</span>我的</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2>地图标点颜色规范</h2>
+      <table>
+        <thead><tr><th>颜色</th><th>含义</th><th>数据条件</th></tr></thead>
+        <tbody>
+          <tr><td>🔵 蓝色</td><td>政府认证</td><td>verify_status = gov_certified</td></tr>
+          <tr><td>🟢 绿色</td><td>已核实</td><td>verify_status = verified</td></tr>
+          <tr><td>🟠 橙色</td><td>有条件允许</td><td>friendly_level = conditional</td></tr>
+          <tr><td>选中态</td><td>外圈光晕 + 放大</td><td>当前底部卡片关联标点</td></tr>
+        </tbody>
+      </table>
+
+      <h2>铲屎官核心数据（地图卡片必展示）</h2>
+      <table>
+        <thead><tr><th>字段</th><th>展示形式</th><th>优先级</th></tr></thead>
+        <tbody>
+          <tr><td>能否携宠</td><td>标签：✅可进 / ⚠️有条件 / ❌不可进</td><td>P0</td></tr>
+          <tr><td>活动区域</td><td>仅外摆 / 室内 / 专属宠物区</td><td>P0</td></tr>
+          <tr><td>体型限制</td><td>小型犬 / 肩高≤45cm / 无限制</td><td>P0</td></tr>
+          <tr><td>入场要求</td><td>牵引 / 嘴套 / 推车</td><td>P0</td></tr>
+          <tr><td>距离 + 步行时间</td><td>800m · 步行约10分钟</td><td>P0</td></tr>
+          <tr><td>核实状态 + 日期</td><td>绿色条：06-15 电话核实</td><td>P0</td></tr>
+          <tr><td>设施</td><td>图标行：草坪/饮水/厕所</td><td>P1</td></tr>
+          <tr><td>营业时间</td><td>列表模式展示</td><td>P1</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRD · MVP 需求 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">04 · PRD · MVP 需求文档</h1>
+      <div class="doc-meta">
+        <span>文档编号：PRD-001</span>
+        <span>版本：v1.0</span>
+        <span>更新：2026-06-20</span>
+        <span>里程碑：MVP 首发</span>
+      </div>
+
+      <div class="card card-highlight">
+        <strong>文档目的：</strong>定义 MVP 版本的功能范围、验收标准与上线门槛，作为开发与测试的唯一需求基线。
+      </div>
+
+      <h2>1. 产品目标</h2>
+      <p>上线一款深圳南山区/福田区可用的宠物友好场所查询小程序，用户可在 30 秒内找到<strong>附近已核实的</strong>遛狗地或携宠餐饮/商场，并查看结构化宠物规则。</p>
+
+      <h2>2. 用户故事（MVP）</h2>
+      <table>
+        <thead><tr><th>ID</th><th>角色</th><th>故事</th><th>优先级</th></tr></thead>
+        <tbody>
+          <tr><td>US-01</td><td>宠主</td><td>作为养狗人，我想在<strong>地图</strong>上看到附近已核实的遛狗地，以便快速决策去哪</td><td><span class="tag tag-p0">P0</span></td></tr>
+          <tr><td>US-02</td><td>宠主</td><td>作为宠主，我想找附近允许携宠的餐厅，并知道是室内还是外摆</td><td><span class="tag tag-p0">P0</span></td></tr>
+          <tr><td>US-03</td><td>宠主</td><td>作为宠主，我想查看场所的核实状态和日期，以便判断是否可信</td><td><span class="tag tag-p0">P0</span></td></tr>
+          <tr><td>US-04</td><td>宠主</td><td>作为宠主，我想一键导航/拨打电话，以便快速前往确认</td><td><span class="tag tag-p0">P0</span></td></tr>
+          <tr><td>US-05</td><td>宠主</td><td>作为宠主，我想收藏常去地点，以便下次快速找到</td><td><span class="tag tag-p1">P1</span></td></tr>
+          <tr><td>US-06</td><td>宠主</td><td>作为宠主，我想纠错过期信息，以便帮助其他宠主避坑</td><td><span class="tag tag-p0">P0</span></td></tr>
+          <tr><td>US-07</td><td>宠主</td><td>作为宠主，我想投稿新发现的友好场所，以便扩充数据库</td><td><span class="tag tag-p1">P1</span></td></tr>
+          <tr><td>US-08</td><td>运营</td><td>作为运营，我想审核用户投稿/纠错，以便维护数据准确性</td><td><span class="tag tag-p0">P0</span></td></tr>
+        </tbody>
+      </table>
+
+      <h2>3. 功能需求清单</h2>
+      <table>
+        <thead><tr><th>模块</th><th>功能点</th><th>描述</th><th>优先级</th><th>版本</th></tr></thead>
+        <tbody>
+          <tr><td>发现</td><td>LBS 自动定位</td><td>获取用户位置，计算距离排序</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>分类 Tab</td><td>遛狗地 / 携宠餐饮 / 携宠商场</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td><strong>地图视图（默认）</strong></td><td>全屏地图标点，按核实状态着色；点击弹出底部 POI 卡片</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>底部 POI 卡片</td><td>展示铲屎官决策数据：可进/外摆/体型/牵引/核实日期/导航电话</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>地图/列表切换</td><td>右侧 Toggle 切换；记住用户偏好（可选）</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>列表视图</td><td>场所卡片：名称、距离、核实标签、规则摘要、营业时间</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>区域切换</td><td>按深圳行政区筛选</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>宠物规则筛选</td><td>大型犬、外摆、有草坪等</td><td>P1</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>发现</td><td>信任条</td><td>「今日展示 N 家已核实场所」</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>详情</td><td>宠物规则卡</td><td>结构化规则字段完整展示</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>详情</td><td>核实状态条</td><td>政府认证/已核实/待核实 + 日期</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>详情</td><td>导航/电话</td><td>跳转系统地图导航、拨号</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>详情</td><td>实拍图</td><td>场所环境图（运营上传 + UGC）</td><td>P1</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>详情</td><td>避坑评价</td><td>固定维度短评</td><td>P1</td><td class="status-v11">V1.1</td></tr>
+          <tr><td>贡献</td><td>投稿新场所</td><td>表单 + 图片上传</td><td>P1</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>贡献</td><td>纠错</td><td>选择原因 + 说明 + 图片</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>贡献</td><td>收藏</td><td>微信本地或云存储收藏列表</td><td>P1</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>专题</td><td>官方遛狗公园</td><td>深圳 11 座政府认证公园专题页</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>我的</td><td>投稿/纠错记录</td><td>查看审核状态</td><td>P1</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>我的</td><td>免责声明</td><td>信息仅供参考，出行前请确认</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+          <tr><td>运营</td><td>后台审核</td><td>云开发控制台或简易管理页</td><td>P0</td><td class="status-mvp">MVP</td></tr>
+        </tbody>
+      </table>
+
+      <h2>4. 验收标准（MVP 上线门槛）</h2>
+      <table>
+        <thead><tr><th>#</th><th>验收项</th><th>标准</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>数据量</td><td>≥ 50 家 <code>verified</code> 或 <code>gov_certified</code> 场所</td></tr>
+          <tr><td>2</td><td>官方公园</td><td>深圳 11 座政府宠物公园全部录入且坐标准确</td></tr>
+          <tr><td>3</td><td>区域覆盖</td><td>南山区 ≥ 30 家，福田区 ≥ 20 家</td></tr>
+          <tr><td>4</td><td>默认展示</td><td>首页默认不展示 <code>pending</code> 状态数据</td></tr>
+          <tr><td>5</td><td>核心路径</td><td>定位 → <strong>地图标点</strong> → 底部卡片 → 详情/导航，全流程 ≤ 3 次点击</td></tr>
+          <tr><td>8</td><td>地图体验</td><td>打开小程序默认进入地图模式；底部卡片必含 4 项铲屎官决策标签</td></tr>
+          <tr><td>6</td><td>纠错闭环</td><td>用户纠错 → 运营 48h 内处理</td></tr>
+          <tr><td>7</td><td>小程序审核</td><td>通过微信审核上线</td></tr>
+        </tbody>
+      </table>
+
+      <h2>5. 非功能需求</h2>
+      <table>
+        <thead><tr><th>类别</th><th>要求</th></tr></thead>
+        <tbody>
+          <tr><td>性能</td><td>首屏列表加载 &lt; 2s（4G 网络）</td></tr>
+          <tr><td>兼容性</td><td>微信基础库 2.20+；iOS / Android 主流机型</td></tr>
+          <tr><td>合规</td><td>显著位置免责声明；不展示未核实为「已友好」</td></tr>
+          <tr><td>隐私</td><td>定位需授权说明；不收集 unnecessary 个人信息</td></tr>
+          <tr><td>可用性</td><td><strong>地图为默认首页视图</strong>；列表为备选；毛玻璃浮动顶栏不遮挡地图</td></tr>
+          <tr><td>数据</td><td>核实超过 90 天自动标 <code>outdated</code></td></tr>
+        </tbody>
+      </table>
+
+      <h2>6. MVP 页面清单（6 页）</h2>
+      <ol>
+        <li>首页（附近 + 分类 + 列表/地图）</li>
+        <li>场所详情页</li>
+        <li>官方遛狗公园专题页</li>
+        <li>投稿页</li>
+        <li>纠错页（可从详情进入）</li>
+        <li>我的（收藏 / 投稿记录 / 关于）</li>
+      </ol>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>原型 · 投稿/纠错 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">原型 · 投稿 / 纠错</h1>
+      <div class="doc-meta"><span>页面编号：P-03, P-04</span><span>关联 PRD：US-06, US-07</span><span>更新：2026-06-20</span></div>
+
+      <div class="wireframe-grid">
+        <div>
+          <div class="wireframe-label">P-03 · 投稿新场所</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen" style="padding:16px;padding-bottom:80px">
+              <div class="proto-header" style="margin:-16px -16px 16px;border-radius:0">
+                <span class="back">←</span>
+                <span>投稿新场所</span>
+              </div>
+              <p style="font-size:12px;color:#666;margin-bottom:16px">发现宠物友好地点？提交后我们将在 48 小时内电话核实。</p>
+
+              <label style="font-size:13px;font-weight:600">场所名称 *</label>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:10px;margin:6px 0 14px;color:#999">例：某某咖啡（南山店）</div>
+
+              <label style="font-size:13px;font-weight:600">详细地址 *</label>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:10px;margin:6px 0 14px;display:flex;justify-content:space-between">
+                <span style="color:#999">点击选择位置</span>
+                <span>📍</span>
+              </div>
+
+              <label style="font-size:13px;font-weight:600">场所类型 *</label>
+              <div style="display:flex;gap:8px;margin:6px 0 14px">
+                <span style="padding:6px 12px;border:2px solid #2d6a4f;border-radius:20px;font-size:12px;background:#ecfdf5">餐饮</span>
+                <span style="padding:6px 12px;border:1px solid #ddd;border-radius:20px;font-size:12px">商场</span>
+                <span style="padding:6px 12px;border:1px solid #ddd;border-radius:20px;font-size:12px">公园</span>
+              </div>
+
+              <label style="font-size:13px;font-weight:600">宠物规则 *</label>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:10px;margin:6px 0 14px;font-size:12px;color:#666">
+                能否进入：⚠️ 有条件<br>
+                区域：外摆 / 室内 / 专属区<br>
+                体型限制 / 入场要求...
+              </div>
+
+              <label style="font-size:13px;font-weight:600">实拍照片 *（至少 1 张）</label>
+              <div style="border:2px dashed #ccc;border-radius:8px;padding:24px;text-align:center;margin:6px 0 14px;color:#999;font-size:12px">
+                ＋ 上传门口标识 / 环境照片
+              </div>
+
+              <button class="proto-btn proto-btn-primary">提交审核</button>
+              <p style="font-size:11px;color:#999;text-align:center;margin-top:8px">审核通过后将标注「已核实」并展示您的发现者标识</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="wireframe-label">P-04 · 纠错</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen" style="padding:16px">
+              <div class="proto-header" style="margin:-16px -16px 16px;border-radius:0">
+                <span class="back">←</span>
+                <span>信息纠错</span>
+              </div>
+              <p style="font-size:13px;margin-bottom:4px"><strong>GEISHA ONLY 瑰夏花园</strong></p>
+              <p style="font-size:12px;color:#666;margin-bottom:16px">请选择问题类型</p>
+
+              <div style="border:2px solid #e76f51;border-radius:8px;padding:12px;margin-bottom:8px;font-size:13px;background:#fef2f2">
+                ◉ 不允许携宠进入（与描述不符）
+              </div>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:8px;font-size:13px">
+                ○ 规则已变更（如改为仅推车）
+              </div>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:8px;font-size:13px">
+                ○ 场所已停业 / 搬迁
+              </div>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:16px;font-size:13px">
+                ○ 其他问题
+              </div>
+
+              <label style="font-size:13px;font-weight:600">补充说明</label>
+              <div style="border:1px solid #ddd;border-radius:8px;padding:10px;margin:6px 0 14px;min-height:60px;font-size:12px;color:#999">
+                描述您遇到的情况，如：周六下午到店被保安拒绝...
+              </div>
+
+              <label style="font-size:13px;font-weight:600">现场照片（选填）</label>
+              <div style="border:2px dashed #ccc;border-radius:8px;padding:20px;text-align:center;margin:6px 0 16px;font-size:12px;color:#999">＋ 上传照片</div>
+
+              <button class="proto-btn proto-btn-primary" style="background:#e76f51">提交纠错</button>
+              <p style="font-size:11px;color:#999;text-align:center;margin-top:8px">我们将在 48 小时内核实并更新</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2>审核状态流转</h2>
+      <table>
+        <thead><tr><th>用户操作</th><th>系统状态</th><th>运营动作</th><th>用户反馈</th></tr></thead>
+        <tbody>
+          <tr><td>投稿提交</td><td>submission: pending</td><td>48h 内电话核实</td><td>「审核中」</td></tr>
+          <tr><td>投稿通过</td><td>place: verified</td><td>录入规则卡</td><td>「已上线」+ 发现者标</td></tr>
+          <tr><td>投稿拒绝</td><td>submission: rejected</td><td>填写拒绝原因</td><td>通知 + 原因</td></tr>
+          <tr><td>纠错提交</td><td>place: outdated</td><td>优先复核，严重立即下架</td><td>「已收到，核实中」</td></tr>
+          <tr><td>纠错确认</td><td>更新或 rejected</td><td>更新规则 / 下线</td><td>「已更新，感谢反馈」</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

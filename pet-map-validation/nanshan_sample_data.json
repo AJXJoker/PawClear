@@ -1,0 +1,2112 @@
+{
+  "meta": {
+    "city": "深圳",
+    "area": "南山区",
+    "center": {
+      "lat": 22.5333,
+      "lng": 113.9304
+    },
+    "radius_m": 5000
+  },
+  "gov_page": {
+    "url": "https://cgj.sz.gov.cn/zjcg/zh/content/post_10406034.html",
+    "ok": false,
+    "parks_found": [],
+    "sections": [],
+    "error": "HTTPSConnectionPool(host='cgj.sz.gov.cn', port=443): Max retries exceeded with url: /zjcg/zh/content/post_10406034.html (Caused by SSLError(SSLError(1, '[SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1000)')))"
+  },
+  "datasets": {
+    "parks_around_5km": [
+      {
+        "name": "荔香公园",
+        "address": "南头街道深南大道南侧",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929473",
+          "lat": "22.536629"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F3022D6"
+      },
+      {
+        "name": "学府社区公园",
+        "address": "学府路6-18号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929842",
+          "lat": "22.525712"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HD37QWYS"
+      },
+      {
+        "name": "柘园",
+        "address": "粤海街道滨海社区锦隆花园内",
+        "district": "南山区",
+        "location": {
+          "lng": "113.933189",
+          "lat": "22.524473"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HKXHR2O9"
+      },
+      {
+        "name": "马家龙街心公园",
+        "address": "正云路36号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.928730",
+          "lat": "22.543369"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F38JMRI"
+      },
+      {
+        "name": "柏斯登梦公园",
+        "address": "南新路与深南大道交叉口东南100米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.921116",
+          "lat": "22.539297"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0MUCO3Y5U"
+      },
+      {
+        "name": "高新中四道社区公园",
+        "address": "南山区科技园警察花园(高新中四道南)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.936423",
+          "lat": "22.542371"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFGBKAUP"
+      },
+      {
+        "name": "滨海共栖花园",
+        "address": "腾讯滨海大厦外(深大南地铁站A口步行400米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.934592",
+          "lat": "22.522636"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0L1JM7W4A"
+      },
+      {
+        "name": "古城社区公园",
+        "address": "深南大道与红龙街交叉口北140米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.921540",
+          "lat": "22.541390"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFHODMGI"
+      },
+      {
+        "name": "麻岭和弦公园",
+        "address": "科技中二路与高新中四道交叉口西150米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.937255",
+          "lat": "22.542982"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFF4JVHE"
+      },
+      {
+        "name": "荔芳社区街心公园",
+        "address": "丁头北巷与南新路交叉口东80米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919842",
+          "lat": "22.527071"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0KUBRNQGX"
+      },
+      {
+        "name": "军民融合街心花园",
+        "address": "高新南九道与粤兴五道交叉口西南60米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.941530",
+          "lat": "22.527814"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0LDKZPB3S"
+      },
+      {
+        "name": "科技园法制文化公园",
+        "address": "科技南三路7-东门(粤海门地铁站D2口步行340米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.943120",
+          "lat": "22.533941"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0H6TK478H"
+      },
+      {
+        "name": "南门公园",
+        "address": "南山大道与深南大道交叉口南头古城(西南角)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920493",
+          "lat": "22.541342"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HDVNXVF3"
+      },
+      {
+        "name": "文心公园",
+        "address": "海德三道(南山书城旁边)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.930375",
+          "lat": "22.521068"
+        },
+        "tel": "0755-26055152",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F37UD4J"
+      },
+      {
+        "name": "麻岭社区街心花园",
+        "address": "高新中二道35-10号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.933683",
+          "lat": "22.545606"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0M6JMCVYS"
+      },
+      {
+        "name": "东华怡心园",
+        "address": "南海大道南山书城地铁C出口(南山店)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.928704",
+          "lat": "22.520640"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0G05ZJ6WB"
+      },
+      {
+        "name": "向南公园",
+        "address": "向南东村统建楼6栋旁向南(南山地铁站A口步行190米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920805",
+          "lat": "22.523605"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFFCOVKL"
+      },
+      {
+        "name": "马家龙社区公园",
+        "address": "玉泉路126号(中山公园地铁站A口步行440米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.927775",
+          "lat": "22.546375"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFGIVGNO"
+      },
+      {
+        "name": "科技园社区公园",
+        "address": "南山区",
+        "district": "南山区",
+        "location": {
+          "lng": "113.941323",
+          "lat": "22.542581"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFH58T6G"
+      },
+      {
+        "name": "虚拟大学园社区公园",
+        "address": "粤兴二道6号(粤海门地铁站G口步行210米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944931",
+          "lat": "22.529994"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFI1SPYJ"
+      },
+      {
+        "name": "联华运动休闲公园",
+        "address": "南海大道2746号海雅缤纷广场(南山书城地铁站B口旁)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929021",
+          "lat": "22.519003"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0KUBRP0XD"
+      },
+      {
+        "name": "星海社区公园",
+        "address": "前海路3101-16号附近",
+        "district": "南山区",
+        "location": {
+          "lng": "113.914551",
+          "lat": "22.536137"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFIXT40I"
+      },
+      {
+        "name": "曦和少儿运动公园",
+        "address": "前海路与学府路交汇处星宇前海购物中心B201-2商铺",
+        "district": "南山区",
+        "location": {
+          "lng": "113.914748",
+          "lat": "22.528806"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFHUBUUC"
+      },
+      {
+        "name": "海德街心公园",
+        "address": "南新路",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919692",
+          "lat": "22.521593"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFJ7O2J8"
+      },
+      {
+        "name": "大板桥小公园",
+        "address": "向南街与大板桥巷交叉口东北",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916278",
+          "lat": "22.524100"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFKFBUYM"
+      },
+      {
+        "name": "科技公园",
+        "address": "海天一路百度大厦旁(科苑地铁站A口步行290米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944490",
+          "lat": "22.523355"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFH2A7DQ"
+      },
+      {
+        "name": "海德苑社区公园",
+        "address": "海德三道与后海滨路交叉口西北40米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.940297",
+          "lat": "22.519108"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0IGGCY9OU"
+      },
+      {
+        "name": "云之园",
+        "address": "科技南路(高新南地铁站A口步行190米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.949525",
+          "lat": "22.531938"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HKS5WLBX"
+      },
+      {
+        "name": "骑行公园",
+        "address": "文心五路与海德一道交叉口东北100米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.937175",
+          "lat": "22.516475"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0MU6RWEQ6"
+      },
+      {
+        "name": "好事公园",
+        "address": "海德二路保利文化广场C区Kaledo商场2楼(只二对面)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.938133",
+          "lat": "22.516816"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0L1DZTSUU"
+      },
+      {
+        "name": "创业路双拥街心花园",
+        "address": "创业路与文心五路交叉口西北160米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.934607",
+          "lat": "22.514820"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0KUB7XPMW"
+      },
+      {
+        "name": "滨福广场街心小公园",
+        "address": "科技南路7-6号滨福世纪广场",
+        "district": "南山区",
+        "location": {
+          "lng": "113.949761",
+          "lat": "22.525369"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFLC0Z71"
+      },
+      {
+        "name": "南园绿云",
+        "address": "南头街道南园社区邦舍公寓楼顶",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916594",
+          "lat": "22.518377"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0I1AHBZ6O"
+      },
+      {
+        "name": "南山本草公园",
+        "address": "南山大道深圳艺术学校南50米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.923789",
+          "lat": "22.553520"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HGODU3UE"
+      },
+      {
+        "name": "美丽湾街心花园",
+        "address": "南光路8-2号附近(南油西地铁站D口步行280米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920446",
+          "lat": "22.511790"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFL3EG47"
+      },
+      {
+        "name": "科苑公园",
+        "address": "科苑花园58区",
+        "district": "南山区",
+        "location": {
+          "lng": "113.949591",
+          "lat": "22.549101"
+        },
+        "tel": "0755-26611719",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFFTLSWC"
+      },
+      {
+        "name": "南联社区公园",
+        "address": "临华路与关口一路交叉口东南200米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.915929",
+          "lat": "22.553082"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0GRMMYTIG"
+      },
+      {
+        "name": "天璟公园",
+        "address": "南海大道与登良路交界东南侧(南油地铁站A口旁)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.926069",
+          "lat": "22.509394"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HD27D75G"
+      },
+      {
+        "name": "水滴花园(深圳万象天地)",
+        "address": "科发路19号深圳万象天地L4层",
+        "district": "南山区",
+        "location": {
+          "lng": "113.955896",
+          "lat": "22.541343"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HDZ930P3"
+      },
+      {
+        "name": "朗山社区公园",
+        "address": "朗山路26号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.937154",
+          "lat": "22.557501"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFIW8DVI"
+      },
+      {
+        "name": "后海民心社区公园",
+        "address": "后海滨路蔚蓝海岸东(登良地铁站E口旁)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.937265",
+          "lat": "22.508251"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFFCQMJP"
+      },
+      {
+        "name": "南油社区公园",
+        "address": "南油地铁站A口步行310米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.927428",
+          "lat": "22.507422"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F38SLYI"
+      },
+      {
+        "name": "超级晚·沙河滨海生态体育公园2区",
+        "address": "白石路2299号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.958653",
+          "lat": "22.532205"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0MBK7R32H"
+      },
+      {
+        "name": "南油社区宠物公园",
+        "address": "南油社区兴南路与好运街交汇处西南角",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929046",
+          "lat": "22.506758"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0J2TD6F9G"
+      },
+      {
+        "name": "前海中心河社区公园",
+        "address": "南青路与南富苑一街交叉口东80米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.912159",
+          "lat": "22.554043"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0G334T9YZ"
+      },
+      {
+        "name": "深圳人才公园",
+        "address": "粤海街道科苑南路3329号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.946958",
+          "lat": "22.511353"
+        },
+        "tel": "0755-86571987",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFI1VATT"
+      },
+      {
+        "name": "拓荒公园",
+        "address": "南油文化广场(南油地铁站F2口步行410米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.927684",
+          "lat": "22.505894"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0IG3H3LAN"
+      },
+      {
+        "name": "追风滑轮公园",
+        "address": "深圳湾公园B区",
+        "district": "南山区",
+        "location": {
+          "lng": "113.954236",
+          "lat": "22.516453"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0H1XP1TV7"
+      },
+      {
+        "name": "小沙山",
+        "address": "滨海大道深圳湾公园内(西侧)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.956717",
+          "lat": "22.519687"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFFE9VIE"
+      },
+      {
+        "name": "东滨社区公园",
+        "address": "兰香二路(登良地铁站A口步行340米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.938602",
+          "lat": "22.505676"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HBRC7JFK"
+      },
+      {
+        "name": "华泰口袋公园",
+        "address": "铁二路48-34号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924215",
+          "lat": "22.561398"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0I3NCBA60"
+      },
+      {
+        "name": "后海批发市场社区公园",
+        "address": "近海路98号后海市场",
+        "district": "南山区",
+        "location": {
+          "lng": "113.931640",
+          "lat": "22.504646"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFHGNU0X"
+      },
+      {
+        "name": "深圳湾公园B区",
+        "address": "望海路深圳湾公园内(西侧)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.953982",
+          "lat": "22.514512"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFHLMYG0"
+      },
+      {
+        "name": "铁路文化公园",
+        "address": "建工村旁",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924654",
+          "lat": "22.561600"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0JRALVYL7"
+      },
+      {
+        "name": "爱榕社区公园",
+        "address": "东滨路与爱榕路交界东南侧",
+        "district": "南山区",
+        "location": {
+          "lng": "113.928721",
+          "lat": "22.504541"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0HD27D75H"
+      },
+      {
+        "name": "前海紫荆园",
+        "address": "鲤鱼门街中国邮政储蓄银行(前海分行)东北侧约230米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.902745",
+          "lat": "22.519928"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0G2M1Z512"
+      },
+      {
+        "name": "松坪山公园",
+        "address": "乌石头路9号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.947283",
+          "lat": "22.558571"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F38NU6H"
+      },
+      {
+        "name": "超级晚·沙河滨海生态体育公园3区",
+        "address": "沙河东路3号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.962810",
+          "lat": "22.531571"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0MBK7QQS9"
+      },
+      {
+        "name": "深圳湾公园流花山公园",
+        "address": "东滨沙河西立交桥",
+        "district": "南山区",
+        "location": {
+          "lng": "113.953692",
+          "lat": "22.512274"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F37WQSV"
+      },
+      {
+        "name": "深圳人才公园2期",
+        "address": "粤海街道蔚蓝海岸社区科苑南路3329号深圳人才公园(西南角)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944625",
+          "lat": "22.505775"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0LAA7OFWD"
+      },
+      {
+        "name": "桂湾公园北岸",
+        "address": "前海一路与听海大道路口桂湾公园(东南角)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.898366",
+          "lat": "22.524998"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0K2H9M2E1"
+      },
+      {
+        "name": "前海中心河露营地",
+        "address": "南山区",
+        "district": "南山区",
+        "location": {
+          "lng": "113.897764",
+          "lat": "22.541301"
+        },
+        "tel": "17683948900",
+        "type": "风景名胜;公园广场;公园|体育休闲服务;休闲场所;露营地",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0LAG7PZI9"
+      },
+      {
+        "name": "西通和谐公园",
+        "address": "兴工路与向南路交界处",
+        "district": "南山区",
+        "location": {
+          "lng": "113.915757",
+          "lat": "22.505075"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F38JH5R"
+      },
+      {
+        "name": "后海滨公园",
+        "address": "后海招商海月花园二期东北(海月地铁站C口步行380米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.937313",
+          "lat": "22.502530"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFFDWZIO"
+      },
+      {
+        "name": "超级晚·沙河滨海生态体育公园4区",
+        "address": "红树西岸附近",
+        "district": "南山区",
+        "location": {
+          "lng": "113.963298",
+          "lat": "22.522564"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0M61RISNE"
+      },
+      {
+        "name": "深圳湾公园-北区",
+        "address": "滨海大道深圳湾公园内(西侧)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.963028",
+          "lat": "22.519071"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFG9LFE7"
+      },
+      {
+        "name": "深圳湾公园北湾鹭港",
+        "address": "滨海大道深圳湾公园内(西侧)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.963039",
+          "lat": "22.518986"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B02F38J0Q1"
+      },
+      {
+        "name": "飞盘体育公园",
+        "address": "桂湾四路与临海大道交叉口西南100米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.893941",
+          "lat": "22.531121"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0L6XMSLCF"
+      },
+      {
+        "name": "深圳湾草地公园",
+        "address": "望海路",
+        "district": "南山区",
+        "location": {
+          "lng": "113.952746",
+          "lat": "22.506309"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0FFGCSNGC"
+      },
+      {
+        "name": "沙河街道白石洲东社区消防文化主题公园",
+        "address": "红树街与石洲中路交叉口东南20米",
+        "district": "南山区",
+        "location": {
+          "lng": "113.967215",
+          "lat": "22.531020"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "park",
+        "source": "amap_around",
+        "amap_id": "B0LK46UU7M"
+      }
+    ],
+    "pet_park_keyword_nanshan": [
+      {
+        "name": "深圳湾公园",
+        "address": "滨海大道",
+        "district": "南山区",
+        "location": {
+          "lng": "113.972602",
+          "lat": "22.518968"
+        },
+        "tel": "0755-83706489",
+        "type": "风景名胜;公园广场;公园",
+        "category": "pet_park_keyword",
+        "source": "amap_keyword",
+        "amap_id": "B0FFFRDS71"
+      },
+      {
+        "name": "深圳人才公园",
+        "address": "粤海街道科苑南路3329号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.946958",
+          "lat": "22.511353"
+        },
+        "tel": "0755-86571987",
+        "type": "风景名胜;公园广场;公园",
+        "category": "pet_park_keyword",
+        "source": "amap_keyword",
+        "amap_id": "B0FFI1VATT"
+      },
+      {
+        "name": "红树林海滨生态公园",
+        "address": "滨河大道(深圳湾公园地铁站D2口步行60米)",
+        "district": "福田区",
+        "location": {
+          "lng": "113.998082",
+          "lat": "22.522076"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "pet_park_keyword",
+        "source": "amap_keyword",
+        "amap_id": "B02F37U9RJ"
+      },
+      {
+        "name": "热带雨林侏罗纪公园",
+        "address": "月亮湾青青路1号深圳南山青青世界",
+        "district": "南山区",
+        "location": {
+          "lng": "113.899784",
+          "lat": "22.499193"
+        },
+        "tel": "0755-26646988",
+        "type": "风景名胜;公园广场;动物园|风景名胜;风景名胜;风景名胜",
+        "category": "pet_park_keyword",
+        "source": "amap_keyword",
+        "amap_id": "B02F38NJDM"
+      },
+      {
+        "name": "南油社区宠物公园",
+        "address": "南油社区兴南路与好运街交汇处西南角",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929046",
+          "lat": "22.506758"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "pet_park_keyword",
+        "source": "amap_keyword",
+        "amap_id": "B0J2TD6F9G"
+      }
+    ],
+    "pet_friendly_merchant_around_5km": [
+      {
+        "name": "深圳南山科技园如家精选PLUS酒店",
+        "address": "深南大道10118号南山工商物价大厦",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929933",
+          "lat": "22.540632"
+        },
+        "tel": "0755-36855866;0755-36855866,9",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFI9PAR6"
+      },
+      {
+        "name": "城枫酒店(深圳南山科技园桃园地铁站店)",
+        "address": "南头街道办南贸街7-24号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920335",
+          "lat": "22.533705"
+        },
+        "tel": "0755-82200075",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0LR67HSFN"
+      },
+      {
+        "name": "她他酒店公寓(深圳深大地铁站店)",
+        "address": "粤海街道桂社区科技南一路33号阳光粤海花园1期二栋35号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.941238",
+          "lat": "22.533644"
+        },
+        "tel": "0755-86700363;17722457785",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFKULBQ4"
+      },
+      {
+        "name": "SIMON快乐民宿(科技区5号店)",
+        "address": "万象新园小区A座15A(南山地铁站E1口步行210米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.926876",
+          "lat": "22.523814"
+        },
+        "tel": "18575680698",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JB1N88FV"
+      },
+      {
+        "name": "她他慢舍公寓深大店(科技区店)",
+        "address": "粤海街道科技南路33号阳光粤海花园一期2栋33-12",
+        "district": "南山区",
+        "location": {
+          "lng": "113.941261",
+          "lat": "22.533583"
+        },
+        "tel": "17722457785",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0LK4RXHMA"
+      },
+      {
+        "name": "IU酒店(深圳大学南山科技园店)",
+        "address": "马家龙泉园路西路61号绿茵丰和家园2楼",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929133",
+          "lat": "22.544104"
+        },
+        "tel": "0755-86227888",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0G1LM7BQ6"
+      },
+      {
+        "name": "鸿福宾馆(深圳南山店)",
+        "address": "南新路3117号(南新路口公交站附近)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919275",
+          "lat": "22.537190"
+        },
+        "tel": "0755-26740009",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B02F37W551"
+      },
+      {
+        "name": "秋果S酒店(深圳科技园南头古城店)",
+        "address": "南新路3125号5号商铺",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919624",
+          "lat": "22.537968"
+        },
+        "tel": "0755-61000168,0",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0KU45Q4X8"
+      },
+      {
+        "name": "深圳金龙兴达宾馆",
+        "address": "南新路2108号南影综合大楼402室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919014",
+          "lat": "22.529599"
+        },
+        "tel": "0755-26577558",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B02F38PWV6"
+      },
+      {
+        "name": "如家旗下华驿酒店(深圳南头古城南山地铁站店)",
+        "address": "南新路2205号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.918503",
+          "lat": "22.530058"
+        },
+        "tel": "0755-26089966;4008203333",
+        "type": "住宿服务;宾馆酒店;经济型连锁酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B02F38K445"
+      },
+      {
+        "name": "家+公寓(向南东村商业街店)",
+        "address": "向南东村72栋(南山地铁站A口步行130米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.922012",
+          "lat": "22.523749"
+        },
+        "tel": "13316598465",
+        "type": "住宿服务;旅馆招待所;旅馆招待所|商务住宅;商务住宅相关;商务住宅相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFHDS2LI"
+      },
+      {
+        "name": "好运寓酒店(大新地铁站店)",
+        "address": "前海路大新新村145号附101号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916677",
+          "lat": "22.532604"
+        },
+        "tel": "0755-22670879;13360522418",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0LUPC4XUD"
+      },
+      {
+        "name": "乌托邦酒店(深圳大学南山地铁站店)",
+        "address": "学府路101号御成府F1层",
+        "district": "南山区",
+        "location": {
+          "lng": "113.918025",
+          "lat": "22.527775"
+        },
+        "tel": "18026936537",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0L3KRCBAF"
+      },
+      {
+        "name": "宏发旅馆(中山南街店)",
+        "address": "南头古城中山南街一坊24号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919721",
+          "lat": "22.541898"
+        },
+        "tel": "13590487021;19168589526",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFF9TV40"
+      },
+      {
+        "name": "南头古城城南有戏主题民宿",
+        "address": "南头街道南头城社区春景街二坊6号C101",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920215",
+          "lat": "22.543165"
+        },
+        "tel": "14704905808",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0H3JN2AQ7"
+      },
+      {
+        "name": "深圳家乐美旅馆(南山南头古城店)",
+        "address": "南头城中山东街76号(蓝球场对面)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.920953",
+          "lat": "22.543775"
+        },
+        "tel": "13714559949",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFKNX6P5"
+      },
+      {
+        "name": "富邦国际酒店",
+        "address": "学府路171号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916024",
+          "lat": "22.527928"
+        },
+        "tel": "0755-26161999;0755-86120000",
+        "type": "住宿服务;宾馆酒店;四星级宾馆",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B02F37VRPC"
+      },
+      {
+        "name": "枢纽公寓(深圳南山大新地铁站店)",
+        "address": "大板桥巷72号大板桥市场A栋",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916285",
+          "lat": "22.526699"
+        },
+        "tel": "19168508328;19926437658;+861056320612,1058781",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFLF80YL"
+      },
+      {
+        "name": "梦舍精品公寓(南山漾日湾畔店)",
+        "address": "海德三道16号漾日湾畔小区2座9F",
+        "district": "南山区",
+        "location": {
+          "lng": "113.938234",
+          "lat": "22.519758"
+        },
+        "tel": "18676390956",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFKDHE8W"
+      },
+      {
+        "name": "梦舍精品公寓(深圳科技园海岸城店)",
+        "address": "科苑南路3156号深圳湾创新科技中心F1层",
+        "district": "南山区",
+        "location": {
+          "lng": "113.947445",
+          "lat": "22.528092"
+        },
+        "tel": "13632695322",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0LRGLT5DI"
+      },
+      {
+        "name": "怡静心民宿(来福士海岸城店)",
+        "address": "海王大厦B座21楼21A房(南光地铁站A口步行90米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.926193",
+          "lat": "22.515945"
+        },
+        "tel": "17875167782;+861056320612,32112247",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0J3H7QYDH"
+      },
+      {
+        "name": "瑞派宠物医院·心脏专科·猫友好·异宠专科(福华南山分院)",
+        "address": "粤海街道创业路社区南海大道2616号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.927180",
+          "lat": "22.512996"
+        },
+        "tel": "0755-26398945;18576736475",
+        "type": "医疗保健服务;动物医疗场所;宠物诊所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0I21HPSQA"
+      },
+      {
+        "name": "深圳新龙门酒店公寓",
+        "address": "大冲新城花园2栋2D(高新园地铁站B口步行490米)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.950287",
+          "lat": "22.542929"
+        },
+        "tel": "17093435782,,275",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0MB1DW0TP"
+      },
+      {
+        "name": "深圳泊居公寓(万象天地店)",
+        "address": "粤海街道科润路大冲新城花园2栋2E座804室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.950915",
+          "lat": "22.541819"
+        },
+        "tel": "18824655467;+861056320612,28552504",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0I3HB73YS"
+      },
+      {
+        "name": "居佳公寓(深圳科技园店)",
+        "address": "粤海街道科技路654号大冲新城花园2栋1C座2203号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.951482",
+          "lat": "22.542294"
+        },
+        "tel": "13670293833;+861056320612,47624",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFH32BZC"
+      },
+      {
+        "name": "君鹏公寓(南山高新园地铁站店)",
+        "address": "粤海街道大冲社区科发路大冲新城花园2栋2B座401室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.952087",
+          "lat": "22.541605"
+        },
+        "tel": "17605689377;18681517735",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0IKJ63FR8"
+      },
+      {
+        "name": "菲斯行政公寓(南山地铁站店)",
+        "address": "南山街道南山大道1001号华联城市中心T5栋U舍702",
+        "district": "南山区",
+        "location": {
+          "lng": "113.916805",
+          "lat": "22.514907"
+        },
+        "tel": "18038178398",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0GKZ79640"
+      },
+      {
+        "name": "深圳湾安达仕酒店",
+        "address": "科苑南路2600号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.947367",
+          "lat": "22.515019"
+        },
+        "tel": "0755-86261234",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0G109HOZ2"
+      },
+      {
+        "name": "联合宠物医院(后海分院)",
+        "address": "后海大道后海名苑居南105-106铺",
+        "district": "南山区",
+        "location": {
+          "lng": "113.931990",
+          "lat": "22.508400"
+        },
+        "tel": "18128809917",
+        "type": "医疗保健服务;专科医院;骨科医院",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFMFHPPF"
+      },
+      {
+        "name": "新晖酒店(南山南油服装市场店)",
+        "address": "粤海街道南海大道海晖大厦金山阁1楼(近农业银行)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925425",
+          "lat": "22.508083"
+        },
+        "tel": "0755-88277665;18620349281",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0ID270867"
+      },
+      {
+        "name": "HULUN小筑民宿(科技区店)",
+        "address": "铜鼓路华润城新城花园",
+        "district": "南山区",
+        "location": {
+          "lng": "113.954835",
+          "lat": "22.546172"
+        },
+        "tel": "13927484396",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K1ZGX0RP"
+      },
+      {
+        "name": "深圳莱茵花园城市青年旅舍",
+        "address": "粤海街道金铜路莱英花园小区8栋1单元702室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.956242",
+          "lat": "22.546620"
+        },
+        "tel": "13269268038",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFITCWVJ"
+      },
+      {
+        "name": "深圳胜似家小筑公寓(深圳湾口岸店)",
+        "address": "新一代国际公寓-南门公寓前台",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925027",
+          "lat": "22.505290"
+        },
+        "tel": [],
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0MGYX7T81"
+      },
+      {
+        "name": "深圳胜似家暖暖公寓(深圳湾口岸店)",
+        "address": "新一代国际公寓-南门公寓前台",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925027",
+          "lat": "22.505290"
+        },
+        "tel": [],
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0MBAS9HPR"
+      },
+      {
+        "name": "深圳胜似家恬然公寓(深圳湾口岸店)",
+        "address": "新一代国际公寓-南门公寓前台",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925027",
+          "lat": "22.505290"
+        },
+        "tel": [],
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0MBAS9A6C"
+      },
+      {
+        "name": "深圳胜似家栖梦公寓(深圳湾口岸店)",
+        "address": "新一代国际公寓-南门公寓前台",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925027",
+          "lat": "22.505290"
+        },
+        "tel": [],
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0J6ZB8ZHV"
+      },
+      {
+        "name": "深圳胜似家辰光公寓(深圳湾口岸店)",
+        "address": "新一代国际公寓-南门公寓前台",
+        "district": "南山区",
+        "location": {
+          "lng": "113.925027",
+          "lat": "22.505290"
+        },
+        "tel": [],
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFHQ3Z7A"
+      },
+      {
+        "name": "后圃恬然民宿公寓(深圳湾口岸店)",
+        "address": "南海大道2002号新一代国际公寓A座707",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924907",
+          "lat": "22.505263"
+        },
+        "tel": "13537858154",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K1GGRP92"
+      },
+      {
+        "name": "后圃栖梦民宿公寓(深圳湾口岸店)",
+        "address": "南海大道2002号新一代国际公寓A座707",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924907",
+          "lat": "22.505263"
+        },
+        "tel": "13537858154",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JGGGOW7W"
+      },
+      {
+        "name": "深圳合家欢酒店公寓(南油服装批发城店)",
+        "address": "粤海街道东滨路南油新一代国际公寓B栋1804室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924870",
+          "lat": "22.505268"
+        },
+        "tel": "+861056320612,68563;010-56320606,68563",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFHHPCMN"
+      },
+      {
+        "name": "后圃公寓(南油地铁站服装批发市场店)",
+        "address": "粤海街道南海大道2002号新一代公寓B座516室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924386",
+          "lat": "22.505242"
+        },
+        "tel": "13728757879;18033082824;+861056320612,143140",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JB9BXOCQ"
+      },
+      {
+        "name": "爱尚短租栖梦公寓(深圳湾口岸店)",
+        "address": "南油东滨路与南海大道交汇处新一代国际公寓(蛇口沃尔玛)A2702",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924498",
+          "lat": "22.505167"
+        },
+        "tel": "18902857260",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K1GGYAPG"
+      },
+      {
+        "name": "前海服务公寓(桂湾地铁站前海卓悦·壹方汇购物中心店)",
+        "address": "前海深港合作区金融街3号综合楼",
+        "district": "南山区",
+        "location": {
+          "lng": "113.898285",
+          "lat": "22.527975"
+        },
+        "tel": "0755-88986999",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JR6SGOTF"
+      },
+      {
+        "name": "深圳南山科技园希尔顿惠庭酒店",
+        "address": "南山科技园北区酷派大厦B座",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944557",
+          "lat": "22.560595"
+        },
+        "tel": "0755-86629666;18098952385;0755-86629666,0",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0H0FULS0M"
+      },
+      {
+        "name": "深圳金紫荆自由行酒店公寓",
+        "address": "南山区",
+        "district": "南山区",
+        "location": {
+          "lng": "113.951032",
+          "lat": "22.557857"
+        },
+        "tel": "18589029456",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFGF0QXY"
+      },
+      {
+        "name": "深圳湾海尚酒店",
+        "address": "科苑南路2277号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.943338",
+          "lat": "22.504101"
+        },
+        "tel": "0755-88273333",
+        "type": "住宿服务;宾馆酒店;五星级宾馆",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFGPRUBC"
+      },
+      {
+        "name": "深圳桐熙园酒店式公寓",
+        "address": "万兴街与宝深路交叉口恒迪公寓内17栋6层",
+        "district": "南山区",
+        "location": {
+          "lng": "113.949577",
+          "lat": "22.560834"
+        },
+        "tel": "13923760073;17666195518;+861056320612,73079",
+        "type": "住宿服务;旅馆招待所;旅馆招待所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFF5XVHI"
+      },
+      {
+        "name": "联合宠物医院(深圳湾分院)",
+        "address": "蛇口街道深圳湾社区中心路2268号曦湾华府花园C17号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.941255",
+          "lat": "22.502014"
+        },
+        "tel": "18026948880",
+        "type": "医疗保健服务;动物医疗场所;宠物诊所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0J2DL0W69"
+      },
+      {
+        "name": "茶瑞蛋民宿(深圳华侨城6号店)",
+        "address": "石洲中路国际市长交流中心",
+        "district": "南山区",
+        "location": {
+          "lng": "113.966592",
+          "lat": "22.538896"
+        },
+        "tel": "4006888215,,223335",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JB94Z7AK"
+      },
+      {
+        "name": "深圳憬黎酒店(深圳湾口岸南山服装批发城店)",
+        "address": "南海大道1081-3号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.921281",
+          "lat": "22.500167"
+        },
+        "tel": "0755-29777188",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K1KRONKL"
+      },
+      {
+        "name": "B家宠物友好咖啡店",
+        "address": "南海大道1078号花园城3期10号",
+        "district": "南山区",
+        "location": {
+          "lng": "113.922549",
+          "lat": "22.499869"
+        },
+        "tel": "18924611639",
+        "type": "餐饮服务;餐饮相关场所;餐饮相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K0MDS4Y7"
+      },
+      {
+        "name": "窝窝萌宠森友会",
+        "address": "沙河街道东方社区深南大道辅路世界之窗停车场",
+        "district": "南山区",
+        "location": {
+          "lng": "113.971190",
+          "lat": "22.536458"
+        },
+        "tel": "18025462945",
+        "type": "体育休闲服务;休闲场所;休闲场所",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0I6Y5SEKR"
+      },
+      {
+        "name": "时光纪青年旅舍(深圳世界之窗店)",
+        "address": "华夏路42号世界花园米兰居1栋2单元",
+        "district": "南山区",
+        "location": {
+          "lng": "113.972568",
+          "lat": "22.539588"
+        },
+        "tel": "18027665025",
+        "type": "住宿服务;旅馆招待所;青年旅舍",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFG7UMJ9"
+      },
+      {
+        "name": "邦拓美诺行政公寓(南山世界之窗店)",
+        "address": "沙河街道星河街社区深业鹤塘岭花园2栋2单元1106室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.973175",
+          "lat": "22.539625"
+        },
+        "tel": "18026905977",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JA14JEHQ"
+      },
+      {
+        "name": "铂斯登行政公寓(深圳万科云城店)",
+        "address": "打石一路与留新三路交界处万科云城六期三栋B座5楼521房",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944804",
+          "lat": "22.572592"
+        },
+        "tel": "18922888134;+861056320612,3318897",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFJRXO2U"
+      },
+      {
+        "name": "深港行政公寓(深圳万科云城六期店)",
+        "address": "打石一路万科云城六期3栋3B座5楼522室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944831",
+          "lat": "22.572696"
+        },
+        "tel": "18825286866",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFJXQYIF"
+      },
+      {
+        "name": "彼爱行政公寓(深圳万科云城六期店)",
+        "address": "西丽打石一路与留新三路交汇万科云城六期3栋",
+        "district": "南山区",
+        "location": {
+          "lng": "113.944837",
+          "lat": "22.572722"
+        },
+        "tel": "13537668887;18604327369;+861056320612,4779720",
+        "type": "住宿服务;宾馆酒店;宾馆酒店",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFL87XX7"
+      },
+      {
+        "name": "深圳茶寓公寓(西丽366大街9号店)",
+        "address": "石二路万科云城3期1栋2楼11室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.943580",
+          "lat": "22.573642"
+        },
+        "tel": "18025850589",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0K1GGYASL"
+      },
+      {
+        "name": "深港行政公寓(深圳万科云城店)",
+        "address": "打石二路万科云城3期1栋2楼10室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.946800",
+          "lat": "22.574706"
+        },
+        "tel": "18025850589;18825286866",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0G2KSR6N5"
+      },
+      {
+        "name": "深圳欢寓高级公寓(水湾·1979广场店)",
+        "address": "荔园路水湾1979小区3座一楼大堂(近地铁2号蛇口线水湾站D出口)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.919053",
+          "lat": "22.490144"
+        },
+        "tel": "13530514065;+862126137886,4732120",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0FFKONJ2K"
+      },
+      {
+        "name": "邦拓美诺行政公寓(创智云城店)",
+        "address": "西丽街道兴科路与创科路交界处创智云城3栋B座1711室",
+        "district": "南山区",
+        "location": {
+          "lng": "113.939366",
+          "lat": "22.577212"
+        },
+        "tel": "18927412994",
+        "type": "住宿服务;住宿服务相关;住宿服务相关",
+        "category": "pet_friendly_merchant",
+        "source": "amap_around_keyword",
+        "amap_id": "B0JU2LB19C"
+      }
+    ],
+    "official_pet_parks_geocoded": [
+      {
+        "name": "景田北六街公园宠物主题园",
+        "address": "花景道(北六街与景田北八街交界处)",
+        "district": "福田区",
+        "location": {
+          "lng": "114.035684",
+          "lat": "22.558214"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园|体育休闲服务;体育休闲服务场所;体育休闲服务场所",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0FFK8MN40",
+        "gov_name": "景田北六街宠物公园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "神兽宠物俱乐部(嘉宝田花园店)",
+        "address": "笋岗街道笋西社区笋岗东路2008号FG栋商铺83号之二",
+        "district": "罗湖区",
+        "location": {
+          "lng": "114.111497",
+          "lat": "22.556775"
+        },
+        "tel": "18124001567",
+        "type": "购物服务;专卖店;宠物用品店",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0J2TH8KR4",
+        "gov_name": "洪湖东宠物乐园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "凯丰社区公园",
+        "address": "奥士达路2-11号",
+        "district": "福田区",
+        "location": {
+          "lng": "114.063356",
+          "lat": "22.564716"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0FFFFFGSF",
+        "gov_name": "春天海社区公园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "宠物家(花园城店)",
+        "address": "蛇口花园城3期2栋102铺",
+        "district": "南山区",
+        "location": {
+          "lng": "113.924393",
+          "lat": "22.498335"
+        },
+        "tel": "0755-23890663;18148527646",
+        "type": "购物服务;专卖店;宠物用品店",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0FFLF0IH3",
+        "gov_name": "四海公园宠物乐园",
+        "matched": true,
+        "in_nanshan": true
+      },
+      {
+        "name": "街心公园",
+        "address": "农林路19号(农林地铁站A口步行320米)",
+        "district": "福田区",
+        "location": {
+          "lng": "114.014829",
+          "lat": "22.539467"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园广场",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0G3RCBACJ",
+        "gov_name": "灵芝街心宠物公园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "宠物乐园",
+        "address": "公园路6号四海公园内(东侧)",
+        "district": "南山区",
+        "location": {
+          "lng": "113.929506",
+          "lat": "22.496116"
+        },
+        "tel": [],
+        "type": "体育休闲服务;体育休闲服务场所;体育休闲服务场所",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0HUA563Z7",
+        "gov_name": "龙岗河干流宠物乐园",
+        "matched": true,
+        "in_nanshan": true
+      },
+      {
+        "name": "宠物公园",
+        "address": "西沙海映路9号GO PARKA座2层",
+        "district": "大埔区",
+        "location": {
+          "lng": "114.270908",
+          "lat": "22.426199"
+        },
+        "tel": "00852-31682528",
+        "type": "购物服务;专卖店;宠物用品店",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0LBAZCFK0",
+        "gov_name": "龙华区宠物公园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "深圳市坪山区养犬教育科普基地",
+        "address": "坪山光祖公园东北门旁",
+        "district": "坪山区",
+        "location": {
+          "lng": "114.378631",
+          "lat": "22.736791"
+        },
+        "tel": [],
+        "type": "科教文化服务;科教文化场所;科教文化场所",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0IGVM1LQ0",
+        "gov_name": "坪山养犬教育科普基地",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "gov_name": "光明区宠物公园",
+        "matched": false
+      },
+      {
+        "name": "宠物主题公园",
+        "address": "葵涌街道福新北路",
+        "district": "龙岗区",
+        "location": {
+          "lng": "114.420429",
+          "lat": "22.639081"
+        },
+        "tel": [],
+        "type": "风景名胜;公园广场;公园",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0J6SA2OD3",
+        "gov_name": "大鹏宠物公园",
+        "matched": true,
+        "in_nanshan": false
+      },
+      {
+        "name": "深汕特别合作区深汕人力资源服务有限公司(深圳分公司)",
+        "address": "福华一路1号大中华国际交易广场F13层",
+        "district": "福田区",
+        "location": {
+          "lng": "114.062076",
+          "lat": "22.535865"
+        },
+        "tel": [],
+        "type": "生活服务;人才市场;人才市场|公司企业;公司;公司",
+        "category": "official_pet_park",
+        "source": "gov_list+amap_geocode",
+        "amap_id": "B0J06542HM",
+        "gov_name": "深汕特别合作区宠物乐园",
+        "matched": true,
+        "in_nanshan": false
+      }
+    ]
+  },
+  "counts": {
+    "parks_around_nanshan": 70,
+    "pet_park_keyword_nanshan": 5,
+    "pet_friendly_nanshan": 61,
+    "gov_parks_in_nanshan": 2
+  }
+}

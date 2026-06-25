@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据模型与字段 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">07 · 数据模型与字段</h1>
+      <div class="doc-meta"><span>文档编号：PD-07</span><span>版本：v1.0</span><span>更新：2026-06-20</span></div>
+
+      <h2>实体关系</h2>
+      <pre>places (场所主表)
+  ├── pet_rules (宠物规则，1:1)
+  ├── verify_logs (核实记录，1:N)
+  ├── photos (图片，1:N)
+  └── reviews (避坑评价，1:N) [V1.1]
+
+user_submissions (投稿/纠错)
+  └── 关联 places</pre>
+
+      <h2>表：places（场所主表）</h2>
+      <table>
+        <thead><tr><th>字段</th><th>类型</th><th>必填</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>id</td><td>string</td><td>✅</td><td>主键 UUID</td></tr>
+          <tr><td>name</td><td>string</td><td>✅</td><td>场所名称</td></tr>
+          <tr><td>category</td><td>enum</td><td>✅</td><td>dog_walk / restaurant / mall</td></tr>
+          <tr><td>address</td><td>string</td><td>✅</td><td>详细地址</td></tr>
+          <tr><td>district</td><td>string</td><td>✅</td><td>行政区，如「南山区」</td></tr>
+          <tr><td>location</td><td>geo</td><td>✅</td><td>{ lat, lng }</td></tr>
+          <tr><td>tel</td><td>string</td><td></td><td>联系电话</td></tr>
+          <tr><td>business_hours</td><td>string</td><td></td><td>营业时间</td></tr>
+          <tr><td>verify_status</td><td>enum</td><td>✅</td><td>gov_certified / verified / pending / outdated / rejected</td></tr>
+          <tr><td>verified_at</td><td>datetime</td><td></td><td>最近核实日期</td></tr>
+          <tr><td>verify_method</td><td>enum</td><td></td><td>phone / onsite / gov_doc / user</td></tr>
+          <tr><td>source</td><td>enum</td><td>✅</td><td>amap / gov / user_submit / manual</td></tr>
+          <tr><td>amap_id</td><td>string</td><td></td><td>高德 POI ID（如有）</td></tr>
+          <tr><td>tips</td><td>string</td><td></td><td>避坑提示文案</td></tr>
+          <tr><td>is_active</td><td>boolean</td><td>✅</td><td>是否上线展示</td></tr>
+          <tr><td>created_at</td><td>datetime</td><td>✅</td><td>创建时间</td></tr>
+          <tr><td>updated_at</td><td>datetime</td><td>✅</td><td>更新时间</td></tr>
+        </tbody>
+      </table>
+
+      <h2>表：pet_rules（宠物规则，产品灵魂）</h2>
+      <table>
+        <thead><tr><th>字段</th><th>类型</th><th>说明</th><th>示例</th></tr></thead>
+        <tbody>
+          <tr><td>friendly_level</td><td>enum</td><td>友好等级</td><td>allowed / conditional / denied</td></tr>
+          <tr><td>pet_types</td><td>array</td><td>适用宠物</td><td>["dog"] / ["dog","cat"]</td></tr>
+          <tr><td>size_limit</td><td>string</td><td>体型限制</td><td>肩高≤45cm / 无限制</td></tr>
+          <tr><td>entry_requirements</td><td>array</td><td>入场要求</td><td>["leash","muzzle","carrier"]</td></tr>
+          <tr><td>area_type</td><td>enum</td><td>活动区域</td><td>indoor / outdoor / terrace / private_room / pet_zone</td></tr>
+          <tr><td>facilities</td><td>array</td><td>设施</td><td>["water","grass","waste_bag","pet_toilet"]</td></tr>
+          <tr><td>fee</td><td>string</td><td>费用</td><td>免费 / 清洁费20元</td></tr>
+          <tr><td>restrictions</td><td>string</td><td>特殊限制</td><td>仅工作日 / 节假日禁入</td></tr>
+          <tr><td>notes</td><td>string</td><td>补充说明</td><td>需提前电话预约</td></tr>
+        </tbody>
+      </table>
+
+      <h2>表：user_submissions（投稿/纠错）</h2>
+      <table>
+        <thead><tr><th>字段</th><th>类型</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>id</td><td>string</td><td>主键</td></tr>
+          <tr><td>type</td><td>enum</td><td>new_place / correction</td></tr>
+          <tr><td>place_id</td><td>string</td><td>纠错时关联场所</td></tr>
+          <tr><td>openid</td><td>string</td><td>微信用户标识</td></tr>
+          <tr><td>payload</td><td>object</td><td>表单 JSON</td></tr>
+          <tr><td>photos</td><td>array</td><td>图片 URL 列表</td></tr>
+          <tr><td>status</td><td>enum</td><td>pending / approved / rejected</td></tr>
+          <tr><td>review_note</td><td>string</td><td>审核备注</td></tr>
+          <tr><td>created_at</td><td>datetime</td><td>提交时间</td></tr>
+        </tbody>
+      </table>
+
+      <h2>数据采集流水线</h2>
+      <div class="card card-highlight">
+        <h4>Layer 1 · 合法批量采集（自动化）</h4>
+        <ul>
+          <li>高德 API：公园 POI、关键词「宠物友好」餐饮（types=050000）</li>
+          <li>政府页解析：深圳 11 座宠物公园名称 + 介绍</li>
+        </ul>
+        <h4>Layer 2 · 线索采集（半自动）</h4>
+        <ul>
+          <li>小红书/点评：人工抄录店名，不自动爬</li>
+        </ul>
+        <h4>Layer 3 · 人工审核（不可省）</h4>
+        <ul>
+          <li>电话核实 → 填写 pet_rules → 标 verified + verified_at</li>
+        </ul>
+        <h4>Layer 4 · 展示规则</h4>
+        <ul>
+          <li>仅 gov_certified / verified 默认展示；pending 需开关才可见</li>
+        </ul>
+      </div>
+
+      <h2>地理编码注意（已验证）</h2>
+      <div class="card card-warn">
+        <ul>
+          <li>政府公园名直接搜高德可能匹配到宠物店 → 用主公园名 + 类型过滤</li>
+          <li>「四海公园宠物乐园」应关联「四海公园」POI 坐标</li>
+          <li>「宠物友好」关键词必须加 types=050000，否则混入酒店</li>
+        </ul>
+      </div>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

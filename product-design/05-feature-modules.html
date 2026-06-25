@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>功能模块详设 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><h1>爪门清 PawClear</h1><div class="version">产品设计文档 v1.1</div></div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">05 · 功能模块详设</h1>
+      <div class="doc-meta"><span>文档编号：PD-05</span><span>版本：v1.1</span><span>更新：2026-06-20</span></div>
+
+      <div class="card card-highlight">
+        <strong>体验优先级：</strong>地图全屏（默认）→ 底部 POI 卡片（铲屎官决策数据）→ 上滑/点击进详情 → 列表为辅助视图。
+      </div>
+
+      <h2>模块架构</h2>
+      <pre>爪门清 PawClear
+├── M1 发现与地图（核心流量入口）
+├── M2 场所详情（差异化核心页）
+├── M3 信任体系（护城河）
+├── M4 用户贡献（冷启动与增长）
+├── M5 场景化入口（提升打开率）
+└── M6 我的（轻量个人中心）</pre>
+
+      <h2>M1 · 发现与地图（地图优先）</h2>
+      <table>
+        <thead><tr><th>功能</th><th>交互说明</th><th>业务规则</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>全屏地图（默认）</strong></td>
+            <td>打开小程序即见地图 + 附近标点；用户蓝点居中</td>
+            <td>标点颜色：蓝=政府认证、绿=已核实、橙=有条件</td>
+          </tr>
+          <tr>
+            <td>底部 POI 卡片</td>
+            <td>点击标点弹出 Sheet：名称、距离、步行时间、决策标签、核实条、导航/电话</td>
+            <td>必含：能否进入、活动区域、体型、入场要求、核实日期</td>
+          </tr>
+          <tr>
+            <td>地图/列表切换</td>
+            <td>右侧浮动 Toggle 或顶栏切换</td>
+            <td>默认地图；切换后记住偏好（localStorage）</td>
+          </tr>
+          <tr>
+            <td>LBS 附近</td>
+            <td>进入小程序请求定位授权，默认 3km 半径，地图视口跟随</td>
+            <td>拒绝授权时默认南山区中心点，提示手动选区</td>
+          </tr>
+          <tr>
+            <td>浮动顶栏</td>
+            <td>毛玻璃：品牌名 + 区域 + 搜索 + 分类 Chips</td>
+            <td>不遮挡地图主体；Chips 横向滚动</td>
+          </tr>
+          <tr>
+            <td>列表卡片</td>
+            <td>见下方卡片规范</td>
+            <td>按距离升序；同距离按核实等级优先</td>
+          </tr>
+          <tr>
+            <td>区域切换</td>
+            <td>顶栏下拉选择深圳行政区</td>
+            <td>切换后重新拉取该区域数据</td>
+          </tr>
+          <tr>
+            <td>筛选器</td>
+            <td>底部抽屉：宠物类型、体型、区域类型、设施</td>
+            <td>多选 AND 逻辑</td>
+          </tr>
+          <tr>
+            <td>信任条</td>
+            <td>列表顶部绿色条</td>
+            <td>文案：「展示 N 家已核实场所 · 0 条未核实」</td>
+          </tr>
+        </tbody>
+      </table>
+      <h4>列表卡片信息层级</h4>
+      <pre>行1: [核实标签] 场所名称                    距离
+行2: 品类图标 + 规则摘要（如：外摆可携宠 · 小型犬 · 有饮水）
+行3: 核实信息（✅ 2026-06-20 电话核实）</pre>
+
+      <h2>M2 · 场所详情</h2>
+      <table>
+        <thead><tr><th>区块</th><th>内容</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>头图</td><td>实拍图轮播或默认品类图</td><td>至少 1 张</td></tr>
+          <tr><td>核实状态条</td><td>置顶，绿色/蓝色/灰色</td><td>含核实方式、日期、核实人</td></tr>
+          <tr><td>基础信息</td><td>地址、电话、营业时间、距离</td><td>电话可点击拨打</td></tr>
+          <tr><td>宠物规则卡</td><td>见数据模型文档</td><td>核心差异化区块</td></tr>
+          <tr><td>避坑提示</td><td>运营配置的注意事项</td><td>如「周末人多建议早去」</td></tr>
+          <tr><td>行动区</td><td>导航 | 电话 | 收藏 | 分享 | 纠错</td><td>固定底部悬浮</td></tr>
+          <tr><td>同类推荐</td><td>附近 3 家同类型已核实场所</td><td>V1.1</td></tr>
+        </tbody>
+      </table>
+
+      <h2>M3 · 信任体系</h2>
+      <table>
+        <thead><tr><th>状态码</th><th>展示标签</th><th>颜色</th><th>规则</th></tr></thead>
+        <tbody>
+          <tr><td><code>gov_certified</code></td><td>政府认证</td><td>蓝色</td><td>深圳城管局 11 公园名单</td></tr>
+          <tr><td><code>verified</code></td><td>已核实</td><td>绿色</td><td>电话/实地核实，90 天内有效</td></tr>
+          <tr><td><code>pending</code></td><td>待核实</td><td>灰色</td><td>用户投稿，默认不在首页展示</td></tr>
+          <tr><td><code>outdated</code></td><td>待复核</td><td>橙色</td><td>超 90 天未复核，降级或隐藏</td></tr>
+          <tr><td><code>rejected</code></td><td>不展示</td><td>—</td><td>核实不通过或纠错确认不可用</td></tr>
+        </tbody>
+      </table>
+      <h4>纠错流程</h4>
+      <div class="flow">
+        <span class="flow-step">用户提交纠错</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">场所标为待复核</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">运营 48h 电话核实</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">更新/下线/维持</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">通知纠错用户</span>
+      </div>
+
+      <h2>M4 · 用户贡献</h2>
+      <table>
+        <thead><tr><th>功能</th><th>必填字段</th><th>审核</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>投稿新场所</td>
+            <td>名称、地址、品类、规则自填、实拍 ≥1 张</td>
+            <td>48h 内电话核实后上线</td>
+          </tr>
+          <tr>
+            <td>纠错</td>
+            <td>纠错类型、说明（图片选填）</td>
+            <td>触发复核，严重问题立即下架</td>
+          </tr>
+          <tr>
+            <td>收藏</td>
+            <td>—</td>
+            <td>无需审核</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>M5 · 场景化入口</h2>
+      <table>
+        <thead><tr><th>入口</th><th>位置</th><th>MVP</th></tr></thead>
+        <tbody>
+          <tr><td>附近遛狗</td><td>首页 Tab 默认</td><td>✅</td></tr>
+          <tr><td>携宠吃饭</td><td>首页 Tab</td><td>✅</td></tr>
+          <tr><td>逛商场</td><td>首页 Tab</td><td>✅</td></tr>
+          <tr><td>官方遛狗地</td><td>首页 Banner / 专题页</td><td>✅</td></tr>
+          <tr><td>周末灵感合集</td><td>首页运营位</td><td>V1.1</td></tr>
+          <tr><td>新手指南（深圳养犬法规）</td><td>我的页面</td><td>V1.1</td></tr>
+        </tbody>
+      </table>
+
+      <h2>M6 · 我的</h2>
+      <ul>
+        <li>我的收藏</li>
+        <li>我的投稿 / 纠错记录（含审核状态）</li>
+        <li>关于我们 & 数据来源说明</li>
+        <li>免责声明</li>
+        <li>联系反馈（微信客服或表单）</li>
+      </ul>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

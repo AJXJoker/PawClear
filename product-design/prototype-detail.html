@@ -1,0 +1,173 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>原型 · 详情页 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>爪门清 PawClear</h1>
+        <div class="version">产品设计文档 v1.1 · 深圳</div>
+      </div>
+      <nav>
+        <div class="nav-group">总览</div><a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div><a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <h1 class="doc-title">原型 · 场所详情页</h1>
+      <div class="doc-meta"><span>品牌：爪门清 PawClear</span><span>页面：P-02</span><span>版本：v1.1</span></div>
+
+      <div class="wireframe-grid">
+        <div>
+          <div class="wireframe-label">官方遛狗地 · 四海公园宠物乐园</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen pc-detail-v2" style="padding-bottom:130px">
+              <div class="hero-img">
+                <span class="back-btn">←</span>
+                <div style="position:absolute;bottom:16px;left:16px;color:#fff">
+                  <span class="tag tag-gov">政府认证</span>
+                  <h3 style="margin:8px 0 0;color:#fff;font-size:20px">四海公园宠物乐园</h3>
+                </div>
+              </div>
+              <div style="padding:16px;margin-top:-16px;background:#fff;border-radius:20px 20px 0 0">
+                <div class="pc-verify-strip" style="margin-top:0">
+                  🏛️ 深圳城管局官方名单 · 2026-06-20 核实
+                </div>
+                <p style="font-size:13px;color:#64748b;margin:12px 0">
+                  📍 公园路82-2号（东门宠物区） · 距你 1.2km · 步行约 15 分钟
+                </p>
+
+                <h4 style="font-size:14px;margin:16px 0 8px">🐕 铲屎官必看</h4>
+                <div class="pc-rule-grid">
+                  <div class="pc-rule-item">
+                    <div class="label">能否进入</div>
+                    <div class="value" style="color:#047857">✅ 允许</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">活动区域</div>
+                    <div class="value">东门宠物专区</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">体型限制</div>
+                    <div class="value">无限制</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">入场要求</div>
+                    <div class="value">牵引绳</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">适用宠物</div>
+                    <div class="value">犬</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">费用</div>
+                    <div class="value">免费</div>
+                  </div>
+                </div>
+
+                <div class="pc-facility-icons" style="justify-content:space-around;background:#f8fafc;padding:12px;border-radius:12px">
+                  <span>🌿 草坪</span>
+                  <span>💧 饮水池</span>
+                  <span>🪑 休憩凳</span>
+                  <span>🎾 活动设施</span>
+                </div>
+
+                <div style="background:#fff7ed;padding:12px;border-radius:12px;margin-top:12px;font-size:12px;color:#9a3412">
+                  💡 <strong>爪门清提示：</strong>宠物区在东门，请勿带犬进入公园其他非宠物区域。
+                </div>
+
+                <p style="font-size:12px;color:#64748b;margin-top:12px">🕐 06:00–23:00 · 📞 0755-XXXXXXX</p>
+              </div>
+              <div style="position:absolute;bottom:0;left:0;right:0;padding:12px 16px 24px;background:#fff;border-top:1px solid #f1f5f9">
+                <button class="proto-btn pc-btn-nav" style="margin:0">🧭 导航前往</button>
+                <div style="display:flex;gap:8px;margin-top:8px">
+                  <button class="proto-btn proto-btn-outline" style="flex:1;margin:0">📞 电话</button>
+                  <button class="proto-btn proto-btn-outline" style="flex:1;margin:0">⭐ 收藏</button>
+                  <button class="proto-btn proto-btn-outline" style="flex:1;margin:0;color:#e76f51;border-color:#fecaca">纠错</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="wireframe-label">携宠餐饮 · 有条件友好</div>
+          <div class="phone-frame">
+            <div class="phone-notch"><span></span></div>
+            <div class="phone-screen pc-detail-v2" style="padding-bottom:130px">
+              <div class="hero-img" style="background:linear-gradient(135deg,#fcd34d,#f59e0b)">
+                <span class="back-btn">←</span>
+              </div>
+              <div style="padding:16px;margin-top:-16px;background:#fff;border-radius:20px 20px 0 0">
+                <span class="tag tag-verify">已核实</span>
+                <h3 style="margin:8px 0 4px">GEISHA ONLY 瑰夏花园</h3>
+                <p style="font-size:13px;color:#64748b">咖啡厅 · 800m</p>
+                <div class="pc-verify-strip">📞 2026-06-15 电话核实 · 店员确认外摆可携宠</div>
+
+                <div class="pc-rule-grid" style="margin-top:12px">
+                  <div class="pc-rule-item">
+                    <div class="label">能否进入</div>
+                    <div class="value" style="color:#c2410c">⚠️ 有条件</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">活动区域</div>
+                    <div class="value">仅外摆</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">体型限制</div>
+                    <div class="value">小型犬 ≤40cm</div>
+                  </div>
+                  <div class="pc-rule-item">
+                    <div class="label">入场要求</div>
+                    <div class="value">牵引 · 自备饮水</div>
+                  </div>
+                </div>
+
+                <div style="background:#fef2f2;padding:12px;border-radius:12px;margin-top:12px;font-size:12px;color:#991b1b">
+                  ⚠️ 点评写「宠物友好」，爪门清核实为<strong>仅外摆</strong>，室内禁止入内。
+                </div>
+              </div>
+              <div style="position:absolute;bottom:0;left:0;right:0;padding:12px 16px 24px;background:#fff;border-top:1px solid #f1f5f9">
+                <button class="proto-btn pc-btn-nav">🧭 导航</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2>详情页信息架构</h2>
+      <ol>
+        <li>头图 + 核实标签（第一视觉信任）</li>
+        <li>地址 / 距离 / 步行时间（出行决策）</li>
+        <li><strong>铲屎官必看</strong> 规则网格 2×N（核心差异化）</li>
+        <li>设施图标行（公园/商场类）</li>
+        <li>爪门清提示 / 避坑对比条</li>
+        <li>营业时间 + 电话</li>
+        <li>底部固定：导航为主 CTA</li>
+      </ol>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>

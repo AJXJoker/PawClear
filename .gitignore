@@ -1,0 +1,28 @@
+# API Keys & secrets
+*.env
+.env.*
+新建文本文档.txt
+*文本文档*
+**/*密钥*
+**/*secret*
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs & temp
+*.log
+*.tmp

@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目背景与机会 | 爪门清 PawClear</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="doc-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>爪门清 PawClear</h1>
+        <div class="version">产品设计文档 v1.1</div>
+      </div>
+      <nav>
+        <div class="nav-group">总览</div>
+        <a href="index.html">文档中心</a>
+        <div class="nav-group">01 项目背景</div>
+        <a href="01-project-background.html">项目背景与机会</a>
+        <div class="nav-group">02 产品定义</div>
+        <a href="02-product-positioning.html">产品定位与亮点</a>
+        <a href="03-competitive-analysis.html">竞品分析</a>
+        <div class="nav-group">03 需求规格</div>
+        <a href="04-prd-mvp.html">PRD · MVP 需求</a>
+        <a href="05-feature-modules.html">功能模块详设</a>
+        <a href="06-user-journey.html">用户旅程</a>
+        <a href="09-ui-design-spec.html">UI 设计规范</a>
+        <div class="nav-group">04 技术产品</div>
+        <a href="07-data-model.html">数据模型与字段</a>
+        <a href="08-version-roadmap.html">版本路线图</a>
+        <div class="nav-group">05 原型设计</div>
+        <a href="prototype-home.html">原型 · 地图首页</a>
+        <a href="prototype-detail.html">原型 · 详情页</a>
+        <a href="prototype-submit.html">原型 · 投稿/纠错</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1 class="doc-title">01 · 项目背景与机会</h1>
+      <div class="doc-meta">
+        <span>文档编号：PD-01</span>
+        <span>版本：v1.0</span>
+        <span>更新：2026-06-20</span>
+      </div>
+
+      <div class="toc">
+        <h3>目录</h3>
+        <ol>
+          <li><a href="#why">为什么做这个项目</a></li>
+          <li><a href="#market">市场与政策背景</a></li>
+          <li><a href="#pain">用户痛点</a></li>
+          <li><a href="#shenzhen">为什么选择深圳</a></li>
+          <li><a href="#validation">数据可行性验证结论</a></li>
+          <li><a href="#constraints">创业约束与应对</a></li>
+        </ol>
+      </div>
+
+      <h2 id="why">1. 为什么做这个项目</h2>
+      <p>养宠人群快速增长，携宠出行成为日常刚需，但<strong>「能不能带宠物进去」</strong>的信息极度匮乏且不可靠。通用地图有 POI，却没有宠物维度的准入规则；点评平台有「宠物友好」标签，但准确率不足，用户频繁踩坑。</p>
+      <p>本项目旨在打造<strong>城市级宠物友好生活白名单</strong>，以「核实过的准确信息」为核心资产，解决深圳宠主「遛狗去哪、吃饭去哪、逛街去哪」的决策难题。</p>
+
+      <h2 id="market">2. 市场与政策背景</h2>
+      <table>
+        <thead><tr><th>维度</th><th>数据/事实</th><th>产品启示</th></tr></thead>
+        <tbody>
+          <tr><td>市场规模</td><td>2025 年城镇犬猫消费市场规模约 3126 亿元</td><td>宠物服务刚需持续增长</td></tr>
+          <tr><td>线下占比</td><td>线下渠道占消费总额约 44%</td><td>到店场景仍是核心</td></tr>
+          <tr><td>出行痛点</td><td>约 38% 宠主认为携宠出行困难</td><td>信息工具需求真实存在</td></tr>
+          <tr><td>深圳政策</td><td>《深圳经济特区公园条例》2025.5.1 施行：犬只不得进公园，除公布名单外</td><td>必须区分「官方可遛狗公园」与普通公园</td></tr>
+          <tr><td>深圳建设</td><td>11 座官方宠物公园、50+ 宠物友好商场、1000+ 宠物友好餐饮（政府口径）</td><td>有数据基础，但分散无统一入口</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="pain">3. 用户痛点</h2>
+      <div class="card">
+        <h4>痛点 1：信息不准</h4>
+        <p>大众点评「宠物友好」标签大量名不副实；连锁餐饮 90% 以上实际不友好。</p>
+        <h4>痛点 2：规则不清</h4>
+        <p>即使友好，也不清楚：室内还是外摆？大型犬行不行？要不要嘴套/推车？</p>
+        <h4>痛点 3：政策多变</h4>
+        <p>商场宠物政策频繁调整，3 年前的攻略今天可能已失效。</p>
+        <h4>痛点 4：遛狗合法性</h4>
+        <p>深圳绝大多数公园禁止犬只进入，宠主不知道去哪合法遛狗。</p>
+        <h4>痛点 5：决策成本高</h4>
+        <p>每次出门前需逐个打电话确认，耗时不确定。</p>
+      </div>
+
+      <h2 id="shenzhen">4. 为什么选择深圳</h2>
+      <ul>
+        <li><strong>政策相对宽松：</strong>未将商场法定禁犬（对比京沪），宠物友好实践活跃</li>
+        <li><strong>数据基础好：</strong>政府公开 11 座宠物公园名单；市场监管局有统计口径</li>
+        <li><strong>市场密度高：</strong>宠物友好餐饮、商场数量全国前列</li>
+        <li><strong>团队可及：</strong>便于实地/电话核实，单城冷启动可执行</li>
+        <li><strong>首发区域：</strong>南山区（已跑通样本数据采集）</li>
+      </ul>
+
+      <h2 id="validation">5. 数据可行性验证结论</h2>
+      <p>技术验证已完成（详见 <code>pet-map-validation/</code> 目录），结论如下：</p>
+      <table>
+        <thead><tr><th>数据源</th><th>可行性</th><th>用途</th></tr></thead>
+        <tbody>
+          <tr><td>高德 POI API</td><td><span class="tag tag-ok">可行</span></td><td>公园/餐饮候选、坐标、周边搜索</td></tr>
+          <tr><td>深圳城管局宠物公园页</td><td><span class="tag tag-ok">可行</span></td><td>11 座官方遛狗地种子（11/11 匹配）</td></tr>
+          <tr><td>市场监管局公开报道</td><td><span class="tag tag-ok">可行</span></td><td>统计口径、政策背景</td></tr>
+          <tr><td>大众点评爬虫</td><td><span class="tag tag-p0">不可行</span></td><td>反爬强，仅人工线索</td></tr>
+          <tr><td>小红书爬虫</td><td><span class="tag tag-p0">不可行</span></td><td>需登录态 API，不适合自动化</td></tr>
+        </tbody>
+      </table>
+      <div class="card card-highlight">
+        <strong>南山样本数据（5km）：</strong>普通公园 70 条 · 餐饮「宠物友好」32 条 · 官方南山宠物公园 1 座（四海公园宠物乐园）· 高德额外发现南油社区宠物公园（待核实）
+      </div>
+
+      <h2 id="constraints">6. 创业约束与应对</h2>
+      <table>
+        <thead><tr><th>约束</th><th>影响</th><th>产品应对</th></tr></thead>
+        <tbody>
+          <tr><td>个人主体小程序</td><td>不能做交易、医疗、复杂地图类目</td><td>纯信息展示 + UGC，导航跳转系统地图</td></tr>
+          <tr><td>资金有限</td><td>无法雇团队、买数据</td><td>单城单区深耕，人工核实 50–100 家精品</td></tr>
+          <tr><td>人少</td><td>运营能力有限</td><td>默认只展示已核实数据；UGC 需审核</td></tr>
+          <tr><td>数据时效</td><td>政策频繁变化</td><td>核实时间戳 + 90 天复核机制 + 用户纠错</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </div>
+  <script src="assets/nav.js"></script>
+</body>
+</html>
