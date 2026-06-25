@@ -1,8 +1,7 @@
-# API Keys & secrets
+# API Keys & secrets（真实 Key 请放本地 .env，勿提交）
 *.env
 .env.*
-新建文本文档.txt
-*文本文档*
+.env.local
 **/*密钥*
 **/*secret*
 
